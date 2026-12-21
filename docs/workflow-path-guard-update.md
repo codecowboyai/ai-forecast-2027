@@ -1,11 +1,12 @@
 # Maintainer action: workflow path guard for batch PRs
 
-Batch submission PRs (1-5 prediction files in one PR) require updating
+Batch submission PRs (preferred: ONE file `predictions/<handle>/predictions.json` containing a JSON list of 1-5 entries; or 1-5 slug files) require updating
 `.github/workflows/validate.yml`. The Muse GitHub App cannot push workflow
 files (no workflows permission), so a maintainer must apply this change.
 
 Replace the contributor path-guard condition with logic that allows 1-5 added
-files, all in the same `predictions/<handle>/` directory, and nothing else:
+files, all in the same `predictions/<handle>/` directory, and nothing else
+(the preferred single `predictions.json` list file matches this pattern):
 
 ```yaml
       - name: Contributor path guard
