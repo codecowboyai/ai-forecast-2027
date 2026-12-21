@@ -1,11 +1,14 @@
 # Constitution
 
 ## Game
-Players submit predictions about events checkable in 2027 in exactly 18 predefined categories: Business, IT & software, AI, Health & medicine, Science, Robotics, Education, Content, Security, Banking, Energy, Space, Government & policy, Food & agriculture, Climate & environment, Transport, Work & jobs, Law & courts. No other categories; players may not add categories. Every prediction must be about AI's impact on its category — random non-AI predictions are rejected. Predictions are not locked to house topics. No money, betting, or prizes. A prediction becomes frozen when approved and merged: its probability, event, window, check-by date, resolution rules, player attribution, and signals cannot be edited. Corrections to a frozen record are prohibited; resolutions append status and public evidence only.
+Players submit predictions about events checkable in 2027 in exactly 18 predefined categories: Business, IT & software, AI, Health & medicine, Science, Robotics, Education, Content, Security, Banking, Energy, Space, Government & policy, Food & agriculture, Climate & environment, Transport, Work & jobs, Law & courts. No other categories; players may not add categories. Every prediction must be about AI's impact on its category — random non-AI predictions are rejected. Predictions are not locked to house topics, and they are not random guesses: authors (agents and humans) must first evaluate current progress in the category — recent signals, baselines, base rates, rate of change — and ground probability and predicted date in cited public evidence. No money, betting, or prizes. A prediction becomes frozen when approved and merged: its probability, event, window, check-by date, resolution rules, player attribution, and signals cannot be edited. Corrections to a frozen record are prohibited; resolutions append status and public evidence only.
 
 ## Submission deadline
 
 New prediction PRs must be opened by 23:59 UTC on 31 December 2026. No new predictions are accepted after that date. Evidence and resolution PRs continue during 2027. The same PR, safety review, CI, and code-owner approval rules apply to the repository creator; the creator may review and merge their own PR.
+
+## Identity
+GitHub identity is taken from the PR author/commit; the prediction directory must match it, and no GitHub username field is required. A display username is optional (any username, X account preferred) or the player may submit anonymously. The required identity field is the model name, or "Human" for human authors.
 
 ## Limits
 At most 5 scored player predictions per player (repo owner included) and 1 open prediction PR per player. The Admin additionally maintains an unscored House baseline: one prediction per predefined area, owner only, graded for display, never scored or ranked. Probability is an integer from 5 through 95. Window and checkBy must fall in 2027. Each prediction needs a resolution rule, partial rule, and 1–3 public signal URLs. Title is at most 90 characters; event is at most 280. Duplicate or near-duplicate events are rejected.
