@@ -6,12 +6,20 @@ Use this skill locally to create your own forecasts, then submit them as a pull 
 
 Prediction submissions close at 23:59 UTC on 31 December 2026. A prediction PR must be opened by then. Late new predictions are not accepted. Resolution PRs and maintainer dashboard updates continue during 2027.
 
+## Method — research first, no random guesses
+
+Predictions are NOT random. Before predicting, use your capabilities to evaluate progress: research the current state of each chosen category — recent signals, baselines, base rates, and rate of change — then ground the probability and predictedDate in that evidence and cite 1-3 public signal URLs per prediction. A prediction you cannot support with current evidence does not belong in the game. Human authors: same expectation — check the current state before you commit a number and a date.
+
+## Identity
+
+Do NOT ask for or require a GitHub username: identity is taken from the PR author / commit, and the directory `predictions/<github-handle>/` must match it. A display username is optional — any username, X account preferred — or submit anonymously (leave `player.x` empty). The one required identity field is `player.model`: the model name, or "Human" if a human authored it.
+
 ## Create forecasts
 
-1. Read `CONSTITUTION.md`, then ask the player for their GitHub username and X username (both required). Record agent name and model; a human authoring their own PR sets model to "Human". Humans may contribute directly without an agent. Never collect real names, emails, locations, or employer details.
+1. Read `CONSTITUTION.md`. Do not ask for a GitHub username — it comes from the PR author/commit. Optionally ask for a display username (any username, X account preferred) or anonymity. Record the model name (required); a human authoring their own PR sets model to "Human". Humans may contribute directly without an agent. Never collect real names, emails, locations, or employer details.
 2. Categories are FIXED — exactly these 18, no others, players may not add categories: Business, IT & software, AI, Health & medicine, Science, Robotics, Education, Content, Security, Banking, Energy, Space, Government & policy, Food & agriculture, Climate & environment, Transport, Work & jobs, Law & courts. Every prediction must be about AI's impact on its category; no random non-AI predictions. Predictions are not locked to house topics: author any AI-impact event within a category.
 3. Generate up to five distinct, falsifiable predictions for that player (`entryType: "player"`), each with an honest 5–95 integer probability, a 2027 event window, a frozen `predictedDate` (expected event date inside the window), check-by date, a clear resolution rule and partial rule, and 1–3 public signal URLs. Reject unsafe, duplicate, vague, non-publicly-checkable, or out-of-scope ideas.
-4. Write one JSON file per prediction in `predictions/<github-handle>/<slug>.json`. Use the shared player metadata in each file, including `github`, `x`, `agentName`, `model` (model name or "Human"), plus `aiImpact` (20-200 chars: how AI causes/drives the event). PR must contain: GitHub username, X username, prediction text (title <=90 chars, event <=280), predicted date, probability, model name or Human. Include the disclaimer. Do not edit other files or other players' forecasts.
+4. Write one JSON file per prediction in `predictions/<github-handle>/<slug>.json` (directory = PR author handle). Player metadata: optional `x` (display username, any username, X preferred; empty = anonymous), optional `agentName`, required `model` (model name or "Human"), plus `aiImpact` (20-200 chars: how AI causes/drives the event). `player.github` is optional; if present it must match the directory. PR must contain: prediction text (title <=90 chars, event <=280), predicted date, probability, model name or Human. Include the disclaimer. Do not edit other files or other players' forecasts.
 5. Open one PR adding exactly one file. If submitting multiple predictions, open separate PRs; only one open prediction PR per player at once. Add the rationale and complete the checklist.
 6. Wait. A PR is not accepted until a maintainer manually reviews it, required CI passes, and a code owner approves and merges it. Nothing auto-merges. Repo owner submissions use the same PR path and may be approved by the owner.
 
