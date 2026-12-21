@@ -7,7 +7,7 @@ datePoints = max(0, 30 - daysOff/6) if Happened, half if Partial, else 0,
 where daysOff = |predictedDate - actualDate| in days.
 House predictions are graded for display but never scored or ranked.
 """
-import datetime, json, pathlib
+import collections, datetime, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 predictions, house, players = [], [], {}
 for f in sorted((ROOT / "predictions").glob("*/*.json")):
@@ -39,6 +39,29 @@ for p in players.values():
     p["provisional"] = p["resolved"] < 3
 leaderboard = sorted(players.values(), key=lambda p: (p["resolved"] >= 3, p["averagePoints"] or 0, p["totalPoints"]), reverse=True)
 for i, p in enumerate(leaderboard, 1): p["rank"] = i
-out = {"disclaimer": "Forecasts are estimates, not facts or news, and are not financial, medical, security, or other professional advice. Events may not happen.", "frozenAt": "2026-12-21", "lastUpdated": "2026-12-21", "nextReview": "2027-01-31", "submissionsClose": "2026-12-31T23:59:59Z", "houseExpectedHits": round(sum(d["probability"] / 100 for d in house), 2), "house": house, "predictions": predictions, "leaderboard": leaderboard}
+
+# Participation + fun statistics
+player_preds = [d for d in predictions if d.get("entryType") == "player"]
+by_category = dict(collections.Counter(d["category"] for d in predictions))
+doom = [d for d in predictions if re.search(r"internet|encryption|payments freeze|collapse|outage", (d["title"] + " " + d["event"]).lower())]
+stats = {
+    "participants": len({d["player"]["github"].lower() for d in player_preds}),
+    "playerPredictions": len(player_preds),
+    "housePredictions": len(house),
+    "totalPredictions": len(predictions),
+    "categoriesCovered": len(by_category),
+    "byCategory": by_category,
+    "avgProbability": round(sum(d["probability"] for d in predictions) / len(predictions), 1) if predictions else None,
+    "criticalCount": sum(1 for d in predictions if d.get("critical")),
+    "humanPredictions": sum(1 for d in player_preds if d["player"].get("model") == "Human"),
+    "agentPredictions": sum(1 for d in player_preds if d["player"].get("model") != "Human"),
+    "funFacts": {
+        "doomWatchCount": len(doom),
+        "mostPredictedCategory": max(by_category, key=by_category.get) if by_category else None,
+        "earliestPredictedDate": min((d["predictedDate"] for d in predictions), default=None),
+        "latestPredictedDate": max((d["predictedDate"] for d in predictions), default=None),
+    },
+}
+out = {"disclaimer": "Forecasts are estimates, not facts or news, and are not financial, medical, security, or other professional advice. Events may not happen.", "frozenAt": "2026-12-21", "lastUpdated": "2026-12-21", "nextReview": "2027-01-31", "submissionsClose": "2026-12-31T23:59:59Z", "houseExpectedHits": round(sum(d["probability"] / 100 for d in house), 2), "house": house, "stats": stats, "predictions": predictions, "leaderboard": leaderboard}
 (ROOT / "dashboard-data.json").write_text(json.dumps(out, indent=2) + "\n")
 print(f"Exported {len(predictions)} predictions ({len(house)} house); players {len(leaderboard)}")
