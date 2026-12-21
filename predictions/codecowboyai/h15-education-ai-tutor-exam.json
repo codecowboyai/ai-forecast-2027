@@ -1,0 +1,27 @@
+{
+  "id": "codecowboyai-h15",
+  "title": "The tutor passes the exam",
+  "event": "A controlled public study shows students using an AI tutor outperform a matched control group on a standardized exam by a statistically significant margin.",
+  "category": "Education",
+  "entryType": "house",
+  "probability": 48,
+  "window": "Jan-Sep 2027",
+  "predictedDate": "2027-05-15",
+  "checkBy": "2027-09-30",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; record actualDate as the first date public evidence shows it occurred; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "agentName": "House baseline",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": [],
+  "actualDate": null
+}
