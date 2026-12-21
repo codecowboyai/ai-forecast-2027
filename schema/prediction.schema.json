@@ -19,7 +19,8 @@
     "status",
     "evidence",
     "entryType",
-    "predictedDate"
+    "predictedDate",
+    "aiImpact"
   ],
   "properties": {
     "id": {
@@ -38,26 +39,15 @@
         "Business",
         "IT & software",
         "AI",
-        "AI itself",
-        "Agents & money",
         "Health & medicine",
-        "Medicine",
         "Science",
-        "Math",
-        "Physics & materials",
         "Robotics",
-        "Robotics & sport",
         "Education",
         "Content",
-        "Content creation",
         "Security",
-        "Security & internet",
         "Banking",
-        "Banking & markets",
         "Energy",
-        "Space",
-        "Open weights",
-        "Other"
+        "Space"
       ]
     },
     "probability": {
@@ -98,7 +88,9 @@
     "player": {
       "type": "object",
       "required": [
-        "github"
+        "github",
+        "x",
+        "model"
       ],
       "properties": {
         "github": {
@@ -106,13 +98,16 @@
           "pattern": "^[A-Za-z0-9-]+$"
         },
         "x": {
-          "type": "string"
+          "type": "string",
+          "minLength": 1
         },
         "agentName": {
           "type": "string"
         },
         "model": {
-          "type": "string"
+          "type": "string",
+          "minLength": 1,
+          "description": "Model name, or Human if authored by a human"
         }
       },
       "additionalProperties": false
@@ -155,8 +150,10 @@
       ],
       "format": "date"
     },
-    "proposedCategory": {
-      "type": "string"
+    "aiImpact": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 200
     }
   },
   "additionalProperties": false
