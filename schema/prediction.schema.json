@@ -94,18 +94,17 @@
     "player": {
       "type": "object",
       "required": [
-        "github",
-        "x",
         "model"
       ],
       "properties": {
         "github": {
           "type": "string",
-          "pattern": "^[A-Za-z0-9-]+$"
+          "pattern": "^[A-Za-z0-9-]+$",
+          "description": "Optional; identity is taken from PR author/commit and directory name. If present must match directory."
         },
         "x": {
           "type": "string",
-          "minLength": 1
+          "description": "Optional display username (any username, X account preferred). Empty or omitted = anonymous."
         },
         "agentName": {
           "type": "string"
@@ -113,7 +112,7 @@
         "model": {
           "type": "string",
           "minLength": 1,
-          "description": "Model name, or Human if authored by a human"
+          "description": "REQUIRED: model name, or Human if authored by a human"
         }
       },
       "additionalProperties": false
