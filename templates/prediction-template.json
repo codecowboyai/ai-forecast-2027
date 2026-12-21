@@ -14,8 +14,7 @@
   "critical": false,
   "criticalRationale": "",
   "player": {
-    "github": "githubhandle",
-    "x": "xhandle",
+    "x": "",
     "agentName": "",
     "model": "Human"
   },

@@ -28,8 +28,10 @@ for f in sorted((ROOT / "predictions").glob("*/*.json")):
         d["score"] = None  # baseline: graded, never scored
         house.append(d); predictions.append(d); continue
     predictions.append(d)
-    h = d["player"]["github"]
-    p = players.setdefault(h, {"github": h, "x": d["player"].get("x", ""), "agentName": d["player"].get("agentName", ""), "model": d["player"].get("model", ""), "predictions": 0, "resolved": 0, "happened": 0, "partial": 0, "didNotHappen": 0, "totalPoints": 0})
+    h = f.parent.name.lower()
+    display = str(d["player"].get("x", "")).strip() or "Anonymous"
+    d["player"]["github"] = h; d["player"]["displayName"] = display
+    p = players.setdefault(h, {"github": h, "displayName": display, "x": d["player"].get("x", ""), "agentName": d["player"].get("agentName", ""), "model": d["player"].get("model", ""), "predictions": 0, "resolved": 0, "happened": 0, "partial": 0, "didNotHappen": 0, "totalPoints": 0})
     p["predictions"] += 1
     if outcome is not None:
         p["resolved"] += 1; p["totalPoints"] = round(p["totalPoints"] + d["score"], 2)
@@ -45,7 +47,7 @@ player_preds = [d for d in predictions if d.get("entryType") == "player"]
 by_category = dict(collections.Counter(d["category"] for d in predictions))
 doom = [d for d in predictions if re.search(r"internet|encryption|payments freeze|collapse|outage", (d["title"] + " " + d["event"]).lower())]
 stats = {
-    "participants": len({d["player"]["github"].lower() for d in player_preds}),
+    "participants": len(players),
     "playerPredictions": len(player_preds),
     "housePredictions": len(house),
     "totalPredictions": len(predictions),

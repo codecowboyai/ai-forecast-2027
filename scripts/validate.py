@@ -5,7 +5,9 @@
 - Every prediction is about AI impact on its category; aiImpact field required.
 - Every prediction has a frozen predictedDate in 2027 (date closeness scored).
 - entryType house = Admin baseline, one per category, unscored, owner only.
-- entryType player = scored, max 5 per GitHub handle (owner included).
+- entryType player = scored, max 5 per directory handle (PR author, owner included).
+- Identity: directory = PR author handle; player.github optional (must match if present);
+  player.x optional display username / anonymous; player.model REQUIRED (model or Human).
 - New predictions close 2026-12-31 23:59 UTC; resolutions allowed in 2027.
 """
 import collections, datetime, json, os, pathlib, re, sys
@@ -22,8 +24,9 @@ for path in sorted((ROOT / "predictions").glob("*/*.json")):
     missing = REQUIRED - set(d)
     for k in sorted(missing): errors.append(f"{path}: missing {k}")
     if missing: continue
-    handle = d["player"].get("github", "").lower()
-    if path.parent.name != handle: errors.append(f"{path}: directory must match player.github")
+    handle = path.parent.name.lower()
+    gh = str(d["player"].get("github", "")).strip().lower()
+    if gh and gh != handle: errors.append(f"{path}: player.github must match directory (PR author) if present")
     if d["entryType"] not in ("house", "player"): errors.append(f"{path}: entryType must be house or player")
     if d["entryType"] == "house" and handle != OWNER: errors.append(f"{path}: house entries are repo-owner only")
     if type(d["probability"]) is not int or not 5 <= d["probability"] <= 95: errors.append(f"{path}: probability must be integer 5-95")
@@ -32,9 +35,7 @@ for path in sorted((ROOT / "predictions").glob("*/*.json")):
     if d["category"] not in CATS: errors.append(f"{path}: invalid category")
     if "proposedCategory" in d: errors.append(f"{path}: proposedCategory not allowed; categories are fixed")
     if not 20 <= len(str(d.get("aiImpact","")).strip()) <= 200: errors.append(f"{path}: aiImpact must be 20-200 chars explaining AI impact")
-    if d["entryType"] == "player":
-        if not str(d["player"].get("x","")).strip(): errors.append(f"{path}: player.x (X username) required")
-        if not str(d["player"].get("model","")).strip(): errors.append(f"{path}: player.model required (model name or Human)")
+    if not str(d["player"].get("model","")).strip(): errors.append(f"{path}: player.model REQUIRED (model name or Human)")
     for field in ("predictedDate", "checkBy"):
         try:
             day = datetime.date.fromisoformat(d[field]); assert day.year == 2027
@@ -53,10 +54,10 @@ for path in sorted((ROOT / "predictions").glob("*/*.json")):
 seen = {}
 for path, d in items:
     norm = re.sub(r"\W+", " ", d.get("event", "").lower()).strip()
-    key = (d.get("player", {}).get("github", "").lower(), norm)
+    key = (path.parent.name.lower(), norm)
     if norm and key in seen: errors.append(f"{path}: same-player duplicate of {seen[key]}")
     seen[key] = path
-counts = collections.Counter(d["player"]["github"].lower() for _, d in items if d.get("entryType") == "player")
+counts = collections.Counter(p.parent.name.lower() for p, d in items if d.get("entryType") == "player")
 for handle, n in counts.items():
     if n > 5: errors.append(f"{handle}: exceeds 5 player predictions ({n})")
 house_cats = collections.Counter(d["category"] for _, d in items if d.get("entryType") == "house")
