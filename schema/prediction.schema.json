@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "AI Forecast 2027 prediction file: list of 1-5 entries (preferred, predictions/<handle>/predictions.json) or single entry object (slug file)",
+  "title": "AI Forecast 2027 prediction file: players submit ONLY predictions/<handle>/predictions.json, a JSON list of 1-5 entries; single entry object is house-baseline slug files only (owner)",
   "oneOf": [
     {
       "type": "array",

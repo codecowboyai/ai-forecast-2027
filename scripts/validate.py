@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Validate the AI Forecast 2027 prediction registry.
 
-- Exactly 12 predefined categories; no Other, no player-added categories.
+- Exactly 18 predefined categories; no Other, no player-added categories.
 - Every prediction is about AI impact on its category; aiImpact field required.
 - Every prediction has a frozen predictedDate in 2027 (date closeness scored).
 - entryType house = Admin baseline, one per category, unscored, owner only.
 - entryType player = scored, max 5 entries per directory handle (owner included).
-- Preferred file: predictions/<handle>/predictions.json = JSON list of 1-5 entries;
-  single-object slug files predictions/<handle>/<slug>.json still accepted.
+- ONLY player format: predictions/<handle>/predictions.json = JSON list of 1-5 entries.
+  Player slug files are rejected; house baseline slug files (owner only) are exempt.
 - Identity: directory = PR author handle; player.github optional (must match if present);
   player.x optional display username / anonymous; player.model REQUIRED (model or Human).
 - New predictions close 2026-12-31 23:59 UTC; resolutions allowed in 2027.
@@ -22,8 +22,8 @@ errors, items = [], []
 for path in sorted((ROOT / "predictions").glob("*/*.json")):
     try: raw = json.loads(path.read_text())
     except Exception as e: errors.append(f"{path}: invalid JSON: {e}"); continue
-    # Preferred: predictions/<handle>/predictions.json = JSON list of 1-5 entries.
-    # Backward compatible: single-object slug files predictions/<handle>/<slug>.json.
+    # Players: ONLY predictions/<handle>/predictions.json, a JSON list of 1-5 entries.
+    # House baseline slug files (single object, owner only) remain valid.
     entries = raw if isinstance(raw, list) else [raw]
     if isinstance(raw, list) and not 1 <= len(raw) <= 5:
         errors.append(f"{path}: predictions list must contain 1-5 entries ({len(raw)})")
@@ -38,6 +38,8 @@ for path in sorted((ROOT / "predictions").glob("*/*.json")):
       if gh and gh != handle: errors.append(f"{path}: player.github must match directory (PR author) if present")
       if d["entryType"] not in ("house", "player"): errors.append(f"{path}: entryType must be house or player")
       if d["entryType"] == "house" and handle != OWNER: errors.append(f"{path}: house entries are repo-owner only")
+      if d["entryType"] == "player" and (path.name != "predictions.json" or not isinstance(raw, list)):
+          errors.append(f"{path}: player predictions must be a JSON list in predictions/<handle>/predictions.json (only format; no slug files)")
       if type(d["probability"]) is not int or not 5 <= d["probability"] <= 95: errors.append(f"{path}: probability must be integer 5-95")
       if not 1 <= len(d["title"]) <= 90: errors.append(f"{path}: title must be 1-90 chars")
       if not 1 <= len(d["event"]) <= 280: errors.append(f"{path}: event must be 1-280 chars")
