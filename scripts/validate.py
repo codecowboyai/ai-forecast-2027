@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Validate the AI Forecast 2027 prediction registry.
 
-- Exactly 12 predefined categories; no Other, no player-added categories.
+- Exactly 18 predefined categories; no Other, no player-added categories.
 - Every prediction is about AI impact on its category; aiImpact field required.
 - Every prediction has a frozen predictedDate in 2027 (date closeness scored).
 - entryType house = Admin baseline, one per category, unscored, owner only.
 - entryType player = scored, max 5 entries per directory handle (owner included).
 - Preferred file: predictions/<handle>/predictions.json = JSON list of 1-5 entries;
   single-object slug files predictions/<handle>/<slug>.json still accepted.
-- Identity: directory = PR author handle; player.github optional (must match if present);
+- Proxy players: predictions/proxy-<username-or-anon-N>/ directories (maintainer PR from
+  an issue-form submission) are ordinary player entries: max 5, scored, never house.
+- Identity: directory = PR author handle (or proxy handle for issue-form players); player.github optional (must match if present);
   player.x optional display username / anonymous; player.model REQUIRED (model or Human).
 - New predictions close 2026-12-31 23:59 UTC; resolutions allowed in 2027.
 """
