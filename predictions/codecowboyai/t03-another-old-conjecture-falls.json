@@ -2,7 +2,7 @@
   "id": "codecowboyai-03",
   "title": "Another old conjecture falls",
   "event": "An AI-primary proof or disproof of a named open problem older than 10 years is formally verified and accepted by domain experts.",
-  "category": "Math",
+  "category": "Science",
   "probability": 44,
   "window": "May-Oct 2027",
   "checkBy": "2027-10-31",
@@ -16,12 +16,14 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "Founding forecast",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
   "entryType": "house",
   "predictedDate": "2027-07-31",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "AI theorem provers and search can crack conjectures that resisted human mathematicians."
 }
