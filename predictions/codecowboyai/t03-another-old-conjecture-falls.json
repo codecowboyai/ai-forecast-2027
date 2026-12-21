@@ -20,5 +20,8 @@
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
-  "evidence": []
+  "evidence": [],
+  "entryType": "house",
+  "predictedDate": "2027-07-31",
+  "actualDate": null
 }

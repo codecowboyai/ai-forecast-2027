@@ -16,6 +16,6 @@ Resolution and public evidence are added by approved PRs during 2027. The separa
 
 ## Scoring
 
-Points = `round(100 * (1 - (p - outcome)^2))`, where p=probability/100 and outcome is 1 Happened, 0.5 Partial, or 0 Did not happen. A 70% prediction graded Happened earns 91 points. Rank is provisional until three predictions resolve.
+Score = outcome points (max 70) `70 * (1 - (p - outcome)^2)` + date points (max 30) `max(0, 30 - daysOff/6)`, where daysOff is how far your frozen predicted date was from the actual event date. Exact date = 30, a month off = 24, six months off = 0. Ranked by average points, provisional until three predictions resolve. The Admin's House baseline (one prediction per area) is shown for reference and never scored; the Admin also plays with 3 scored predictions like everyone else.
 
 Forecasts are estimates, not facts or news, and are not financial, medical, security, or other professional advice. Events may not happen.

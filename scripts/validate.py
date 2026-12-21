@@ -1,37 +1,67 @@
 #!/usr/bin/env python3
-import json, pathlib, re, sys, datetime
-ROOT=pathlib.Path(__file__).resolve().parents[1]
-CATS={"AI itself","Agents & money","Math","Physics & materials","Medicine","Robotics & sport","Content creation","Security & internet","Banking & markets","Open weights","Energy","Space","Education","Other"}
-errors=[]; items=[]
-for path in sorted((ROOT/'predictions').glob('*/*.json')):
- try: d=json.loads(path.read_text())
- except Exception as e: errors.append(f'{path}: invalid JSON: {e}'); continue
- items.append((path,d)); required={'id','title','event','category','probability','window','checkBy','resolutionRule','partialRule','signals','critical','criticalRationale','player','frozenAt','status','evidence'}
- for k in sorted(required-set(d)): errors.append(f'{path}: missing {k}')
- if required-set(d): continue
- if path.parent.name != d['player'].get('github','').lower(): errors.append(f'{path}: directory must match player.github')
- if not 5<=d['probability']<=95: errors.append(f'{path}: probability must be integer 5-95')
- if type(d['probability']) is not int: errors.append(f'{path}: probability must be an integer')
- if len(d['title'])>90 or not d['title']: errors.append(f'{path}: title must be 1-90 chars')
- if len(d['event'])>280 or not d['event']: errors.append(f'{path}: event must be 1-280 chars')
- if d['category'] not in CATS: errors.append(f'{path}: invalid category')
- try:
-  day=datetime.date.fromisoformat(d['checkBy']); assert day.year==2027
- except Exception: errors.append(f'{path}: checkBy must be a valid date in 2027')
- for key in ('resolutionRule','partialRule'):
-  if not isinstance(d[key],str) or len(d[key].strip())<10: errors.append(f'{path}: {key} is required')
- if not 1<=len(d['signals'])<=3 or any(not re.match(r'^https://',u) for u in d['signals']): errors.append(f'{path}: signals must contain 1-3 https URLs')
- if d['critical'] and not d['criticalRationale'].strip(): errors.append(f'{path}: critical prediction needs criticalRationale')
- if d['status'] not in ('Pending','Happened','Partial','Did not happen'): errors.append(f'{path}: invalid status')
- if not isinstance(d['evidence'],list): errors.append(f'{path}: evidence must be an array')
-for i,(pa,a) in enumerate(items):
- for pb,b in items[i+1:]:
-  if a.get('player',{}).get('github','').lower()==b.get('player',{}).get('github','').lower() and a.get('status')=='Pending' and b.get('status')=='Pending': pass
-  aa=re.sub(r'\W+',' ',a.get('event','').lower()).strip(); bb=re.sub(r'\W+',' ',b.get('event','').lower()).strip()
-  if aa and aa==bb: errors.append(f'{pa} duplicates event in {pb}')
-from collections import Counter
-cnt=Counter(d.get('player',{}).get('github','').lower() for _,d in items)
-for h,n in cnt.items():
- if n>3 and h!='codecowboyai': errors.append(f'{h}: exceeds 3 predictions ({n})')
-if errors: print('\n'.join('ERROR: '+x for x in errors)); sys.exit(1)
-print(f'Validated {len(items)} predictions.')
+"""Validate the AI Forecast 2027 prediction registry.
+
+- Broad predefined categories (not AI-only); Other requires proposedCategory.
+- Every prediction has a frozen predictedDate in 2027 (date closeness scored).
+- entryType house = Admin baseline, one per category, unscored, owner only.
+- entryType player = scored, max 3 per GitHub handle (owner included).
+- New predictions close 2026-12-31 23:59 UTC; resolutions allowed in 2027.
+"""
+import collections, datetime, json, os, pathlib, re, sys
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+OWNER = "codecowboyai"
+DEADLINE = datetime.datetime(2026, 12, 31, 23, 59, 59, tzinfo=datetime.timezone.utc)
+CATS = {"Business","IT & software","AI","AI itself","Agents & money","Health & medicine","Medicine","Science","Math","Physics & materials","Robotics","Robotics & sport","Education","Content","Content creation","Security","Security & internet","Banking","Banking & markets","Energy","Space","Open weights","Other"}
+REQUIRED = {"id","title","event","category","entryType","probability","window","predictedDate","checkBy","resolutionRule","partialRule","signals","critical","criticalRationale","player","frozenAt","status","evidence"}
+errors, items = [], []
+for path in sorted((ROOT / "predictions").glob("*/*.json")):
+    try: d = json.loads(path.read_text())
+    except Exception as e: errors.append(f"{path}: invalid JSON: {e}"); continue
+    items.append((path, d))
+    missing = REQUIRED - set(d)
+    for k in sorted(missing): errors.append(f"{path}: missing {k}")
+    if missing: continue
+    handle = d["player"].get("github", "").lower()
+    if path.parent.name != handle: errors.append(f"{path}: directory must match player.github")
+    if d["entryType"] not in ("house", "player"): errors.append(f"{path}: entryType must be house or player")
+    if d["entryType"] == "house" and handle != OWNER: errors.append(f"{path}: house entries are repo-owner only")
+    if type(d["probability"]) is not int or not 5 <= d["probability"] <= 95: errors.append(f"{path}: probability must be integer 5-95")
+    if not 1 <= len(d["title"]) <= 90: errors.append(f"{path}: title must be 1-90 chars")
+    if not 1 <= len(d["event"]) <= 280: errors.append(f"{path}: event must be 1-280 chars")
+    if d["category"] not in CATS: errors.append(f"{path}: invalid category")
+    if d["category"] == "Other" and not str(d.get("proposedCategory", "")).strip(): errors.append(f"{path}: Other requires proposedCategory")
+    for field in ("predictedDate", "checkBy"):
+        try:
+            day = datetime.date.fromisoformat(d[field]); assert day.year == 2027
+        except Exception: errors.append(f"{path}: {field} must be a valid date in 2027")
+    if d.get("actualDate") is not None:
+        try: datetime.date.fromisoformat(d["actualDate"])
+        except Exception: errors.append(f"{path}: actualDate must be a valid date or null")
+    if d["status"] in ("Happened", "Partial") and not d.get("actualDate"): errors.append(f"{path}: Happened/Partial requires actualDate")
+    for key in ("resolutionRule", "partialRule"):
+        if not isinstance(d[key], str) or len(d[key].strip()) < 10: errors.append(f"{path}: {key} is required")
+    if not 1 <= len(d["signals"]) <= 3 or any(not re.match(r"^https://", u) for u in d["signals"]): errors.append(f"{path}: signals must contain 1-3 https URLs")
+    if d["critical"] and not d["criticalRationale"].strip(): errors.append(f"{path}: critical prediction needs criticalRationale")
+    if d["status"] not in ("Pending", "Happened", "Partial", "Did not happen"): errors.append(f"{path}: invalid status")
+    if not isinstance(d["evidence"], list): errors.append(f"{path}: evidence must be an array")
+# Exact copies banned per player; same event by different players allowed.
+seen = {}
+for path, d in items:
+    norm = re.sub(r"\W+", " ", d.get("event", "").lower()).strip()
+    key = (d.get("player", {}).get("github", "").lower(), norm)
+    if norm and key in seen: errors.append(f"{path}: same-player duplicate of {seen[key]}")
+    seen[key] = path
+counts = collections.Counter(d["player"]["github"].lower() for _, d in items if d.get("entryType") == "player")
+for handle, n in counts.items():
+    if n > 3: errors.append(f"{handle}: exceeds 3 player predictions ({n})")
+house_cats = collections.Counter(d["category"] for _, d in items if d.get("entryType") == "house")
+for cat, n in house_cats.items():
+    if n > 1: errors.append(f"house: more than one baseline prediction for {cat} ({n})")
+if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
+    added = [l for l in os.environ.get("ADDED_PREDICTION_FILES", "").splitlines() if l]
+    if added and datetime.datetime.now(datetime.timezone.utc) > DEADLINE:
+        errors.append("New predictions closed 2026-12-31 23:59 UTC; this PR adds new prediction file(s).")
+if errors:
+    print("\n".join("ERROR: " + x for x in errors)); sys.exit(1)
+house = sum(1 for _, d in items if d.get("entryType") == "house")
+print(f"Validated {len(items)} predictions ({house} house, {len(items)-house} player).")

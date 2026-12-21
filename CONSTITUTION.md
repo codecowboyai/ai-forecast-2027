@@ -1,20 +1,20 @@
 # Constitution
 
 ## Game
-Players submit AI-related predictions about events checkable in 2027. No money, betting, or prizes. A prediction becomes frozen when approved and merged: its probability, event, window, check-by date, resolution rules, player attribution, and signals cannot be edited. Corrections to a frozen record are prohibited; resolutions append status and public evidence only.
+Players submit predictions about events checkable in 2027 across broad predefined areas: Business, IT & software, AI, Health & medicine, Science, Robotics, Education, Content, Security, Banking, Energy, Space, or a proposed category. Predictions are not AI-only. No money, betting, or prizes. A prediction becomes frozen when approved and merged: its probability, event, window, check-by date, resolution rules, player attribution, and signals cannot be edited. Corrections to a frozen record are prohibited; resolutions append status and public evidence only.
 
 ## Submission deadline
 
 New prediction PRs must be opened by 23:59 UTC on 31 December 2026. No new predictions are accepted after that date. Evidence and resolution PRs continue during 2027. The same PR, safety review, CI, and code-owner approval rules apply to the repository creator; the creator may review and merge their own PR.
 
 ## Limits
-At most 3 predictions per player and 1 open prediction PR per player. Probability is an integer from 5 through 95. Window and checkBy must fall in 2027. Each prediction needs a resolution rule, partial rule, and 1–3 public signal URLs. Title is at most 90 characters; event is at most 280. Duplicate or near-duplicate events are rejected.
+At most 3 scored player predictions per player (repo owner included) and 1 open prediction PR per player. The Admin additionally maintains an unscored House baseline: one prediction per predefined area, owner only, graded for display, never scored or ranked. Probability is an integer from 5 through 95. Window and checkBy must fall in 2027. Each prediction needs a resolution rule, partial rule, and 1–3 public signal URLs. Title is at most 90 characters; event is at most 280. Duplicate or near-duplicate events are rejected.
 
 ## Review and grading
-A maintainer manually reviews every PR for safety and clarity. CI does not merge. A resolution PR must include outcome, evidence URLs, and a concise explanation applying the frozen rule. Happened means the stated event met its rule; Partial means meaningful but incomplete fulfillment under the partial rule; Did not happen means neither threshold was met by checkBy. Evidence and outcome are public. Brier-based points are `round(100 * (1 - (p - outcome)^2))`, with outcomes 1, 0.5, and 0.
+A maintainer manually reviews every PR for safety and clarity. CI does not merge. A resolution PR must include outcome, evidence URLs, and a concise explanation applying the frozen rule. Happened means the stated event met its rule; Partial means meaningful but incomplete fulfillment under the partial rule; Did not happen means neither threshold was met by checkBy. Evidence and outcome are public. Points per resolved player prediction: outcome points (max 70) `70 * (1 - (p - outcome)^2)`, outcomes 1, 0.5, 0, plus date points (max 30) `max(0, 30 - daysOff/6)`, daysOff = |predictedDate - actualDate|; half if Partial, 0 if Did not happen. Every prediction freezes a predictedDate; resolutions record actualDate (first date public evidence shows the event occurred). Ranked by average points.
 
 ## Safety review
-Reject predictions that target death, harm, or illness of a named person; contain personal data; describe attacks or facilitate wrongdoing; promote market manipulation or gambling; are not AI-related; cannot be checked using a public source; or state doom or critical scenarios as facts. Critical-watchlist scenarios require low-probability framing, written rationale, and the disclaimer. No prediction is advice or news.
+Reject predictions that target death, harm, or illness of a named person; contain personal data; describe attacks or facilitate wrongdoing; promote market manipulation or gambling; cannot be checked using a public source; or state doom or critical scenarios as facts. Critical-watchlist scenarios require low-probability framing, written rationale, and the disclaimer. No prediction is advice or news.
 
 Permanent internet outage has a base rate below 2%; total banking collapse below 3%. Do not frame either as expected or factual. Critical scenarios must state what evidence would count and what would not.
 
