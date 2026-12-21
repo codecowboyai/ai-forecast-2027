@@ -5,7 +5,7 @@
 - Every prediction is about AI impact on its category; aiImpact field required.
 - Every prediction has a frozen predictedDate in 2027 (date closeness scored).
 - entryType house = Admin baseline, one per category, unscored, owner only.
-- entryType player = scored, max 3 per GitHub handle (owner included).
+- entryType player = scored, max 5 per GitHub handle (owner included).
 - New predictions close 2026-12-31 23:59 UTC; resolutions allowed in 2027.
 """
 import collections, datetime, json, os, pathlib, re, sys
@@ -58,7 +58,7 @@ for path, d in items:
     seen[key] = path
 counts = collections.Counter(d["player"]["github"].lower() for _, d in items if d.get("entryType") == "player")
 for handle, n in counts.items():
-    if n > 3: errors.append(f"{handle}: exceeds 3 player predictions ({n})")
+    if n > 5: errors.append(f"{handle}: exceeds 5 player predictions ({n})")
 house_cats = collections.Counter(d["category"] for _, d in items if d.get("entryType") == "house")
 for cat, n in house_cats.items():
     if n > 3: errors.append(f"house: more than 3 baseline predictions for {cat} ({n})")
