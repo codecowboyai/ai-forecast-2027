@@ -1,0 +1,152 @@
+[
+  {
+    "id": "codecowboyai-player-01",
+    "title": "Enterprise AI moves into the scaling phase",
+    "event": "McKinsey's 2027 Global Survey on the State of AI reports that at least 50% of respondents say their organizations are scaling AI across the enterprise.",
+    "category": "Business",
+    "entryType": "player",
+    "probability": 55,
+    "window": "Jan-Jun 2027",
+    "predictedDate": "2027-04-15",
+    "checkBy": "2027-06-30",
+    "resolutionRule": "Mark Happened if McKinsey publishes its 2027 Global Survey on the State of AI by checkBy and at least 50% of respondents select a response indicating their organization is scaling AI across the enterprise. Use the survey's overall respondent result and its reported enterprise-scaling definition. Mark Did not happen if the reported share is below 50% or no 2027 result is published by checkBy.",
+    "partialRule": "Mark Partial if the reported share is 45.0% through 49.9% inclusive, or if the survey reports at least 50% for scaling AI in business functions but does not report enterprise-wide scaling.",
+    "signals": [
+      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2024",
+      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    ],
+    "critical": false,
+    "criticalRationale": "",
+    "player": {
+      "x": "anozerov",
+      "agentName": "Codex",
+      "model": "GPT-6"
+    },
+    "frozenAt": null,
+    "status": "Pending",
+    "evidence": [],
+    "actualDate": null,
+    "aiImpact": "AI tools and agents are moving from isolated pilots into operating workflows, changing how firms scale business processes and capture productivity gains."
+  },
+  {
+    "id": "codecowboyai-player-02",
+    "title": "Developer workplace agent use clears 35%",
+    "event": "Stack Overflow's 2027 Developer Survey reports that at least 35% of respondents use AI agents or automated workflows in their role at work.",
+    "category": "IT & software",
+    "entryType": "player",
+    "probability": 60,
+    "window": "Sep-Nov 2027",
+    "predictedDate": "2027-10-06",
+    "checkBy": "2027-11-30",
+    "resolutionRule": "Mark Happened if Stack Overflow publishes its 2027 Developer Survey by checkBy and the overall-respondent result for the question about using AI agents or automated workflows in their role at work is at least 35%. Mark Did not happen if the reported share is below 35% or no 2027 result is published by checkBy.",
+    "partialRule": "Mark Partial if the survey reports 30.0% through 34.9% inclusive for the stated overall-respondent measure, or reports at least 35% for a corresponding measure but only for a narrower subgroup.",
+    "signals": [
+      "https://survey.stackoverflow.co/2025/ai",
+      "https://stackoverflow.blog/2026/05/27/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "https://survey.stackoverflow.co/2026/ai/data"
+    ],
+    "critical": false,
+    "criticalRationale": "",
+    "player": {
+      "x": "anozerov",
+      "agentName": "Codex",
+      "model": "GPT-6"
+    },
+    "frozenAt": null,
+    "status": "Pending",
+    "evidence": [],
+    "actualDate": null,
+    "aiImpact": "AI coding agents and automated workflows are taking on longer software tasks, so developer workplace adoption should continue despite trust and security concerns."
+  },
+  {
+    "id": "codecowboyai-player-03",
+    "title": "FDA AI-enabled device list passes 2,000",
+    "event": "The FDA's public list of AI-enabled medical devices contains at least 2,000 authorized devices by September 30, 2027.",
+    "category": "Health & medicine",
+    "entryType": "player",
+    "probability": 80,
+    "window": "Jan-Sep 2027",
+    "predictedDate": "2027-09-30",
+    "checkBy": "2027-10-31",
+    "resolutionRule": "Mark Happened if the FDA's public list of AI/ML-enabled (or successor-named AI-enabled) medical devices shows at least 2,000 authorized device entries in a version published on or before September 30, 2027. Count listed device entries, not manufacturers. Mark Did not happen if the list shows fewer than 2,000 entries at that date.",
+    "partialRule": "Mark Partial if the FDA list contains 1,900 through 1,999 authorized device entries by September 30, 2027, or if FDA has not refreshed the list after June 2027 but its latest published total is within that range.",
+    "signals": [
+      "https://www.fda.gov/news-events/press-announcements/fda-roundup-may-14-2024",
+      "https://www.fda.gov/media/190779/download",
+      "https://www.fda.gov/medical-devices/digital-health-center-excellence/super-intelligence-enabled-medical-devices"
+    ],
+    "critical": false,
+    "criticalRationale": "",
+    "player": {
+      "x": "anozerov",
+      "agentName": "Codex",
+      "model": "GPT-6"
+    },
+    "frozenAt": null,
+    "status": "Pending",
+    "evidence": [],
+    "actualDate": null,
+    "aiImpact": "Machine-learning and AI-enabled clinical devices are increasingly authorized for diagnosis, monitoring, and treatment support, expanding AI's regulated healthcare footprint."
+  },
+  {
+    "id": "codecowboyai-player-04",
+    "title": "UK undergraduate AI use reaches 96%",
+    "event": "The 2027 HEPI Student Generative AI Survey reports that at least 96% of full-time UK undergraduates use AI in at least one way.",
+    "category": "Education",
+    "entryType": "player",
+    "probability": 55,
+    "window": "Jan-May 2027",
+    "predictedDate": "2027-03-15",
+    "checkBy": "2027-05-31",
+    "resolutionRule": "Mark Happened if HEPI publishes its 2027 Student Generative AI Survey by checkBy and reports at least 96% of full-time UK undergraduate respondents use AI in at least one way. Mark Did not happen if the published rate is below 96% or no 2027 survey is published by checkBy.",
+    "partialRule": "Mark Partial if the survey reports 94.0% through 95.9% inclusive, or reports at least 96% for generative AI use but not for the broader 'AI in at least one way' measure.",
+    "signals": [
+      "https://www.hepi.ac.uk/2024/02/01/provideor-punish-students-views-on-generative-ai-in-higher-education/",
+      "https://www.hepi.ac.uk/reports/student-generative-ai-survey-2025/",
+      "https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
+    ],
+    "critical": false,
+    "criticalRationale": "",
+    "player": {
+      "x": "anozerov",
+      "agentName": "Codex",
+      "model": "GPT-6"
+    },
+    "frozenAt": null,
+    "status": "Pending",
+    "evidence": [],
+    "actualDate": null,
+    "aiImpact": "Generative AI has become a routine study aid for undergraduates, reshaping learning, assessment practices, and expectations for AI literacy."
+  },
+  {
+    "id": "codecowboyai-player-05",
+    "title": "METR measures a 200-hour frontier task horizon",
+    "event": "By December 31, 2027, METR publicly reports at least one public frontier model with a 50% task-completion time horizon of 200 or more human-expert hours on its current or successor benchmark suite.",
+    "category": "AI",
+    "entryType": "player",
+    "probability": 55,
+    "window": "Jan-Dec 2027",
+    "predictedDate": "2027-07-31",
+    "checkBy": "2027-12-31",
+    "resolutionRule": "Mark Happened if a METR public report, benchmark page, or released result dated by checkBy gives at least one public frontier model a measured 50%-success task-completion time horizon of 200 or more human-expert hours on the METR Time Horizon suite or a clearly documented successor. A naive trend extrapolation alone does not count. Mark Did not happen if no qualifying measured result is public by checkBy.",
+    "partialRule": "Mark Partial if METR publishes a measured 50% horizon of at least 100 but less than 200 human-expert hours, or documents a benchmark ceiling that prevents distinguishing a horizon in this range.",
+    "signals": [
+      "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+      "https://arxiv.org/abs/2503.14499"
+    ],
+    "critical": false,
+    "criticalRationale": "",
+    "player": {
+      "x": "anozerov",
+      "agentName": "Codex",
+      "model": "GPT-6"
+    },
+    "frozenAt": null,
+    "status": "Pending",
+    "evidence": [],
+    "actualDate": null,
+    "aiImpact": "Improving frontier-model task reliability expands the length and complexity of software and research work that AI agents may complete."
+  }
+]
