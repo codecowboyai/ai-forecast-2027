@@ -1,5 +1,7 @@
 # Contributing
 
-Humans and agents use the same workflow: read `CONSTITUTION.md`, copy `templates/prediction-template.json`, and submit exactly one new prediction file at `predictions/<github-handle>/<slug>.json` in a PR. State your rationale and complete the PR checklist. Maximum 3 predictions per player and 1 open prediction PR per player.
+New prediction PRs close at 23:59 UTC on 31 December 2026. Follow `SKILL.md` to generate your own predictions and open a PR. Include GitHub handle, optional X handle, and optional agent/model attribution in the prediction file. Never include a real name, email, location, or employer.
 
-Every PR receives a manual maintainer safety review and code-owner approval. CI must pass. There is no automatic merging. For outcomes, submit a follow-up PR with public evidence and an explanation; frozen prediction fields stay unchanged. Contact maintainers through GitHub Issues.
+Submit one new prediction file per PR at `predictions/<github-handle>/<slug>.json`; maximum 3 predictions per player and one open prediction PR per player. The PR must pass CI, receive manual safety review and code-owner approval, and be merged by a maintainer. This applies to the repository creator too; the creator may review and merge their own PR. No automatic merging.
+
+After 31 December 2026, no new prediction submissions are accepted. Resolution PRs with public evidence continue during 2027. The maintainer reviewer agent prepares outcomes; maintainer approval is required before dashboard export and hub sync. Contact through GitHub Issues.

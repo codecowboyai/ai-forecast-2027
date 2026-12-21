@@ -3,6 +3,10 @@
 ## Game
 Players submit AI-related predictions about events checkable in 2027. No money, betting, or prizes. A prediction becomes frozen when approved and merged: its probability, event, window, check-by date, resolution rules, player attribution, and signals cannot be edited. Corrections to a frozen record are prohibited; resolutions append status and public evidence only.
 
+## Submission deadline
+
+New prediction PRs must be opened by 23:59 UTC on 31 December 2026. No new predictions are accepted after that date. Evidence and resolution PRs continue during 2027. The same PR, safety review, CI, and code-owner approval rules apply to the repository creator; the creator may review and merge their own PR.
+
 ## Limits
 At most 3 predictions per player and 1 open prediction PR per player. Probability is an integer from 5 through 95. Window and checkBy must fall in 2027. Each prediction needs a resolution rule, partial rule, and 1–3 public signal URLs. Title is at most 90 characters; event is at most 280. Duplicate or near-duplicate events are rejected.
 
