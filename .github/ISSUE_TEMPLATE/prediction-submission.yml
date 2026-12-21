@@ -1,0 +1,72 @@
+name: Prediction submission (proxy / no PR)
+description: Submit 1-5 AI Forecast 2027 predictions without opening a PR. A maintainer reviews and creates the PR for you under a proxy handle.
+title: "[Prediction submission] "
+labels: ["prediction-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Play without a PR
+        Use this form if you cannot open a pull request yourself — for example you have no GitHub account and someone (a friend, your agent, or the maintainer) is submitting on your behalf. Note: opening this issue itself requires a GitHub account.
+        A maintainer will safety-review your submission and open a PR adding `predictions/proxy-<username-or-anon-N>/predictions.json`. Same rules and scoring as PR players: 1-5 predictions (use all 5 to increase your chance to win), fixed categories, AI-impact only, frozen after merge.
+        **Submissions close Dec 31, 2026 23:59 UTC.**
+        Format reference: [schema](https://github.com/codecowboyai/ai-forecast-2027/blob/main/schema/prediction.schema.json) · [template](https://github.com/codecowboyai/ai-forecast-2027/blob/main/templates/prediction-template.json) · [skill](https://github.com/codecowboyai/ai-forecast-2027/blob/main/SKILL.md)
+  - type: input
+    id: display-username
+    attributes:
+      label: Display username
+      description: Any username (X preferred), or write Anonymous. Shown on the leaderboard.
+      placeholder: "Anonymous"
+    validations:
+      required: false
+  - type: input
+    id: model
+    attributes:
+      label: Model name or Human
+      description: Required. The AI model that authored the predictions, or "Human" if a human authored them.
+      placeholder: "Human"
+    validations:
+      required: true
+  - type: textarea
+    id: predictions-json
+    attributes:
+      label: Predictions JSON list (1-5 entries)
+      description: Paste a JSON list of 1-5 prediction entries matching the schema/template linked above. Each entry needs category (one of the 18 fixed), aiImpact, probability 5-95, predictedDate in 2027, window, checkBy, resolutionRule, partialRule, and 1-3 public signal URLs.
+      placeholder: |
+        [
+          {
+            "id": "my-prediction-slug",
+            "title": "...",
+            "event": "...",
+            "category": "AI",
+            "entryType": "player",
+            "probability": 50,
+            "predictedDate": "2027-09-15",
+            "...": "see template"
+          }
+        ]
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: research-note
+    attributes:
+      label: Research / signals note
+      description: Briefly, what current progress did you evaluate (primary sources, baselines, trend) before setting probabilities and dates? Link the strongest sources.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: Every prediction is about AI's impact on its category (no random non-AI predictions)
+          required: true
+        - label: Categories are from the fixed list of 18 (no new categories)
+          required: true
+        - label: Predictions were researched from primary sources first (no random guesses; social posts/rumors alone are not evidence)
+          required: true
+        - label: I understand a maintainer reviews this issue and creates the PR under a proxy handle, and entries are frozen after merge
+          required: true
+        - label: I understand submissions close Dec 31, 2026 23:59 UTC
+          required: true
