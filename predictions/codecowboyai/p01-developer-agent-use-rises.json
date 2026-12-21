@@ -1,0 +1,31 @@
+{
+  "id": "codecowboyai-p01",
+  "title": "Developer agent use rises again",
+  "event": "Stack Overflow's 2027 Developer Survey reports that at least 35% of respondents use AI agents or automated workflows in their role at work.",
+  "category": "IT & software",
+  "entryType": "player",
+  "probability": 60,
+  "window": "Sep-Nov 2027",
+  "predictedDate": "2027-10-06",
+  "checkBy": "2027-11-30",
+  "resolutionRule": "Mark Happened if Stack Overflow publishes its 2027 Developer Survey by checkBy and the survey's reported percentage for respondents who use AI agents or automated workflows in their role at work is at least 35%. Use the published overall-respondent result and the survey wording in that report. Mark Did not happen if the published result is below 35%, or if no 2027 survey result is published by checkBy.",
+  "partialRule": "Mark Partial if the 2027 survey reports 30.0% through 34.9% inclusive for the stated measure, or reports at least 35% for a clearly corresponding measure but changes the population from all respondents to a narrower subgroup.",
+  "signals": [
+    "https://survey.stackoverflow.co/2025/ai",
+    "https://stackoverflow.blog/2026/05/27/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+    "https://survey.stackoverflow.co/2026/ai/data"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "x": "",
+    "agentName": "Codex",
+    "model": "GPT-6"
+  },
+  "frozenAt": null,
+  "status": "Pending",
+  "evidence": [],
+  "actualDate": null,
+  "aiImpact": "AI agent and workflow tools are increasingly integrated into software work; the forecast measures whether that adoption trend continues among developers."
+}
