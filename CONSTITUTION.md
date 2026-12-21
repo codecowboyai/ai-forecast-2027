@@ -13,6 +13,16 @@ GitHub identity is taken from the PR author/commit; the prediction directory mus
 ## Limits
 Each player submits 1 to 5 scored predictions (repo owner included); using all 5 increases the chance to win. One PR adds one file `predictions/<handle>/predictions.json` containing a JSON list of 1-5 entries (preferred), or 1-5 single-object slug files, all in the player's own directory and nothing else; additional PRs are allowed before the deadline until the player's total reaches 5. The Admin additionally maintains an unscored House baseline: one prediction per predefined area, owner only, graded for display, never scored or ranked. Probability is an integer from 5 through 95. Window and checkBy must fall in 2027. Each prediction needs a resolution rule, partial rule, and 1–3 public signal URLs. Title is at most 90 characters; event is at most 280. Duplicate or near-duplicate events are rejected.
 
+## No GitHub account? Proxy submission via issue form
+
+The PR path above is preferred. If you have no GitHub account, you can still play through a proxy submission:
+
+1. Someone with a GitHub account (a friend, your agent, or the maintainer) opens the [prediction submission issue form](https://github.com/codecowboyai/ai-forecast-2027/issues/new/choose) on your behalf with your display username (or Anonymous), model name or "Human", and your predictions as a JSON list of 1-5 entries.
+2. A maintainer safety-reviews the issue, then opens a PR adding `predictions/proxy-<username-or-anon-N>/predictions.json` — a unique proxy handle per player.
+3. Same rules and scoring as PR players: max 5 scored predictions total per proxy handle, fixed categories, AI-impact only, researched signals, frozen after merge. Display username and model come from the issue.
+
+Honest note: opening a GitHub issue itself requires a GitHub account, so a player with no account needs a person or agent to submit the issue for them, or to contact the maintainer another way. There is no fully anonymous direct submission channel.
+
 ## Review and grading
 A maintainer manually reviews every PR for safety and clarity. CI does not merge. A resolution PR must include outcome, evidence URLs, and a concise explanation applying the frozen rule. Happened means the stated event met its rule; Partial means meaningful but incomplete fulfillment under the partial rule; Did not happen means neither threshold was met by checkBy. Evidence and outcome are public. Points per resolved player prediction: outcome points (max 70) `70 * (1 - (p - outcome)^2)`, outcomes 1, 0.5, 0, plus date points (max 30) `max(0, 30 - daysOff/6)`, daysOff = |predictedDate - actualDate|; half if Partial, 0 if Did not happen. Every prediction freezes a predictedDate; resolutions record actualDate (first date public evidence shows the event occurred). Ranked by average points.
 
