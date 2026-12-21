@@ -1,7 +1,7 @@
 # Constitution
 
 ## Game
-Players submit predictions about events checkable in 2027 across broad predefined areas: Business, IT & software, AI, Health & medicine, Science, Robotics, Education, Content, Security, Banking, Energy, Space, or a proposed category. Predictions are not AI-only. No money, betting, or prizes. A prediction becomes frozen when approved and merged: its probability, event, window, check-by date, resolution rules, player attribution, and signals cannot be edited. Corrections to a frozen record are prohibited; resolutions append status and public evidence only.
+Players submit predictions about events checkable in 2027 in exactly 12 predefined categories: Business, IT & software, AI, Health & medicine, Science, Robotics, Education, Content, Security, Banking, Energy, Space. No other categories; players may not add categories. Every prediction must be about AI's impact on its category — random non-AI predictions are rejected. Predictions are not locked to house topics. No money, betting, or prizes. A prediction becomes frozen when approved and merged: its probability, event, window, check-by date, resolution rules, player attribution, and signals cannot be edited. Corrections to a frozen record are prohibited; resolutions append status and public evidence only.
 
 ## Submission deadline
 
@@ -14,7 +14,7 @@ At most 3 scored player predictions per player (repo owner included) and 1 open 
 A maintainer manually reviews every PR for safety and clarity. CI does not merge. A resolution PR must include outcome, evidence URLs, and a concise explanation applying the frozen rule. Happened means the stated event met its rule; Partial means meaningful but incomplete fulfillment under the partial rule; Did not happen means neither threshold was met by checkBy. Evidence and outcome are public. Points per resolved player prediction: outcome points (max 70) `70 * (1 - (p - outcome)^2)`, outcomes 1, 0.5, 0, plus date points (max 30) `max(0, 30 - daysOff/6)`, daysOff = |predictedDate - actualDate|; half if Partial, 0 if Did not happen. Every prediction freezes a predictedDate; resolutions record actualDate (first date public evidence shows the event occurred). Ranked by average points.
 
 ## Safety review
-Reject predictions that target death, harm, or illness of a named person; contain personal data; describe attacks or facilitate wrongdoing; promote market manipulation or gambling; cannot be checked using a public source; or state doom or critical scenarios as facts. Critical-watchlist scenarios require low-probability framing, written rationale, and the disclaimer. No prediction is advice or news.
+Reject predictions that are not about AI impact on one of the 12 fixed categories; that target death, harm, or illness of a named person; contain personal data; describe attacks or facilitate wrongdoing; promote market manipulation or gambling; cannot be checked using a public source; or state doom or critical scenarios as facts. Critical-watchlist scenarios require low-probability framing, written rationale, and the disclaimer. No prediction is advice or news.
 
 Permanent internet outage has a base rate below 2%; total banking collapse below 3%. Do not frame either as expected or factual. Critical scenarios must state what evidence would count and what would not.
 
