@@ -2,7 +2,7 @@
 
 ## Contributor checklist
 - [ ] New prediction PR opened by 31 December 2026 UTC.
-- [ ] 1-5 new prediction files, all under my own `predictions/<github-handle>/` directory, no other files changed. (Use all 5 to increase your chance to win.)
+- [ ] One file `predictions/<github-handle>/predictions.json` with a JSON list of 1-5 entries (preferred), or 1-5 slug files, under my own directory, no other files changed. (Use all 5 to increase your chance to win.)
 - [ ] Model name or "Human" recorded; display username optional (any username, X preferred) or anonymous; no real name, email, location, or employer.
 - [ ] Each prediction is AI-impact in a fixed category, checkable in 2027, probability 5-95, predicted date in 2027, 1-3 public signals, research-grounded (no random guesses).
 - [ ] Title/event length, player limit (5 total), and uniqueness checked.
