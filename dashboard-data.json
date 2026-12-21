@@ -4,6 +4,26 @@
   "lastUpdated": "2026-12-21",
   "nextReview": "2027-01-31",
   "submissionsClose": "2026-12-31T23:59:59Z",
+  "categories": [
+    "Business",
+    "IT & software",
+    "AI",
+    "Health & medicine",
+    "Science",
+    "Robotics",
+    "Education",
+    "Content",
+    "Security",
+    "Banking",
+    "Energy",
+    "Space",
+    "Government & policy",
+    "Food & agriculture",
+    "Climate & environment",
+    "Transport",
+    "Work & jobs",
+    "Law & courts"
+  ],
   "houseExpectedHits": 9.55,
   "house": [
     {
