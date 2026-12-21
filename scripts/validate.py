@@ -12,7 +12,7 @@ import collections, datetime, json, os, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OWNER = "codecowboyai"
 DEADLINE = datetime.datetime(2026, 12, 31, 23, 59, 59, tzinfo=datetime.timezone.utc)
-CATS = {"Business","IT & software","AI","Health & medicine","Science","Robotics","Education","Content","Security","Banking","Energy","Space"}
+CATS = {"Business","IT & software","AI","Health & medicine","Science","Robotics","Education","Content","Security","Banking","Energy","Space","Government & policy","Food & agriculture","Climate & environment","Transport","Work & jobs","Law & courts"}
 REQUIRED = {"id","title","event","category","entryType","probability","window","predictedDate","checkBy","resolutionRule","partialRule","signals","critical","criticalRationale","aiImpact","player","frozenAt","status","evidence"}
 errors, items = [], []
 for path in sorted((ROOT / "predictions").glob("*/*.json")):
