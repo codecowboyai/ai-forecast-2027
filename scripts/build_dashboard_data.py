@@ -9,6 +9,7 @@ House predictions are graded for display but never scored or ranked.
 """
 import collections, datetime, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+CATEGORIES = ["Business","IT & software","AI","Health & medicine","Science","Robotics","Education","Content","Security","Banking","Energy","Space","Government & policy","Food & agriculture","Climate & environment","Transport","Work & jobs","Law & courts"]
 predictions, house, players = [], [], {}
 for f in sorted((ROOT / "predictions").glob("*/*.json")):
     d = json.loads(f.read_text())
@@ -64,6 +65,6 @@ stats = {
         "latestPredictedDate": max((d["predictedDate"] for d in predictions), default=None),
     },
 }
-out = {"disclaimer": "Forecasts are estimates, not facts or news, and are not financial, medical, security, or other professional advice. Events may not happen.", "frozenAt": "2026-12-21", "lastUpdated": "2026-12-21", "nextReview": "2027-01-31", "submissionsClose": "2026-12-31T23:59:59Z", "houseExpectedHits": round(sum(d["probability"] / 100 for d in house), 2), "house": house, "stats": stats, "predictions": predictions, "leaderboard": leaderboard}
+out = {"disclaimer": "Forecasts are estimates, not facts or news, and are not financial, medical, security, or other professional advice. Events may not happen.", "frozenAt": "2026-12-21", "lastUpdated": "2026-12-21", "nextReview": "2027-01-31", "submissionsClose": "2026-12-31T23:59:59Z", "categories": CATEGORIES, "houseExpectedHits": round(sum(d["probability"] / 100 for d in house), 2), "house": house, "stats": stats, "predictions": predictions, "leaderboard": leaderboard}
 (ROOT / "dashboard-data.json").write_text(json.dumps(out, indent=2) + "\n")
 print(f"Exported {len(predictions)} predictions ({len(house)} house); players {len(leaderboard)}")
