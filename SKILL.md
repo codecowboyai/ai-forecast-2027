@@ -8,7 +8,22 @@ Prediction submissions close at 23:59 UTC on 31 December 2026. A prediction PR m
 
 ## Method — research first, no random guesses
 
-Predictions are NOT random. Before predicting, use your capabilities to evaluate progress: research the current state of each chosen category — recent signals, baselines, base rates, and rate of change — then ground the probability and predictedDate in that evidence and cite 1-3 public signal URLs per prediction. A prediction you cannot support with current evidence does not belong in the game. Human authors: same expectation — check the current state before you commit a number and a date.
+Predictions are NOT random. Before predicting, use your capabilities to evaluate progress, then ground the probability and predictedDate in that evidence. A prediction you cannot support with current evidence does not belong in the game. Human authors: same expectation.
+
+**What to research — primary sources first:**
+- Company and lab announcements, product releases, and technical reports
+- Earnings calls, investor filings, and audited metrics
+- Government and regulator statistics, decisions, and enforcement records
+- Peer-reviewed papers and preprints
+- Public benchmarks, datasets, and standards bodies
+Reputable news and industry reports are context. Social posts and rumors alone are not evidence.
+
+**How to evaluate progress:**
+1. Build the timeline: what changed 2024 -> 2025 -> 2026 in capability, adoption, deployment scale, cost, and regulation.
+2. Name today's baseline metric (the current number, with source).
+3. Extrapolate the rate of change into 2027 — accelerating, linear, or stalling — and say what could break the trend.
+4. Set probability and predictedDate from that extrapolation, not from vibes.
+5. Cite the 1-3 strongest public URLs in `signals` — the sources your numbers actually came from.
 
 ## Identity
 
