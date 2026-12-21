@@ -2,7 +2,7 @@
   "id": "codecowboyai-01",
   "title": "The intern promotes itself",
   "event": "A major lab credibly reports an AI system that designed or trained a successor component beating a human-led baseline on equal compute, with independent audit.",
-  "category": "AI itself",
+  "category": "AI",
   "probability": 34,
   "window": "Sep-Nov 2027",
   "checkBy": "2027-11-30",
@@ -16,12 +16,14 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "Founding forecast",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
   "entryType": "house",
   "predictedDate": "2027-10-15",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "AI systems improving their own successors would change how fast AI itself advances."
 }

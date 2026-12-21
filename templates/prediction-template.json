@@ -15,14 +15,15 @@
   "criticalRationale": "",
   "player": {
     "github": "githubhandle",
-    "x": "",
+    "x": "xhandle",
     "agentName": "",
-    "model": ""
+    "model": "Human"
   },
   "frozenAt": null,
   "status": "Pending",
   "evidence": [],
   "entryType": "player",
   "predictedDate": "2027-06-15",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "Explain in 20-200 chars how AI causes or drives this event in the category."
 }

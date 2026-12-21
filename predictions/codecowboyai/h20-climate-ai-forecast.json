@@ -1,0 +1,29 @@
+{
+  "id": "codecowboyai-h20",
+  "title": "The forecast sees the storm first",
+  "event": "An AI weather/climate model publicly beats the leading physics-based model on a major extreme-event forecast benchmark over a full season.",
+  "category": "Climate & environment",
+  "entryType": "house",
+  "probability": 49,
+  "window": "Feb-Nov 2027",
+  "predictedDate": "2027-08-15",
+  "checkBy": "2027-11-30",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; record actualDate as the first date public evidence shows it occurred; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "x": "anozerov",
+    "agentName": "House baseline",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": [],
+  "actualDate": null,
+  "aiImpact": "AI forecasting outperforming physics models changes climate preparedness."
+}

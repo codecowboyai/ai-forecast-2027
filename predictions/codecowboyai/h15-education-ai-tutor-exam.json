@@ -18,10 +18,12 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "House baseline",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "AI tutors outperforming controls would change how education is delivered."
 }

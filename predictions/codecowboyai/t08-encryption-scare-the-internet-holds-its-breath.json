@@ -2,7 +2,7 @@
   "id": "codecowboyai-08",
   "title": "Encryption scare: the internet holds its breath",
   "event": "A cryptographic weakness (AI-assisted or quantum-related) forces an emergency migration or a temporary shutdown longer than 4 hours at a major internet or banking service.",
-  "category": "Security & internet",
+  "category": "Security",
   "probability": 18,
   "window": "Jan-Jul 2027",
   "checkBy": "2027-07-31",
@@ -16,12 +16,14 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "Founding forecast",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
   "entryType": "house",
   "predictedDate": "2027-04-15",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "AI vulnerability discovery could expose encryption weaknesses faster than defenders patch."
 }

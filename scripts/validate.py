@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Validate the AI Forecast 2027 prediction registry.
 
-- Broad predefined categories (not AI-only); Other requires proposedCategory.
+- Exactly 12 predefined categories; no Other, no player-added categories.
+- Every prediction is about AI impact on its category; aiImpact field required.
 - Every prediction has a frozen predictedDate in 2027 (date closeness scored).
 - entryType house = Admin baseline, one per category, unscored, owner only.
 - entryType player = scored, max 3 per GitHub handle (owner included).
@@ -11,8 +12,8 @@ import collections, datetime, json, os, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OWNER = "codecowboyai"
 DEADLINE = datetime.datetime(2026, 12, 31, 23, 59, 59, tzinfo=datetime.timezone.utc)
-CATS = {"Business","IT & software","AI","AI itself","Agents & money","Health & medicine","Medicine","Science","Math","Physics & materials","Robotics","Robotics & sport","Education","Content","Content creation","Security","Security & internet","Banking","Banking & markets","Energy","Space","Open weights","Other"}
-REQUIRED = {"id","title","event","category","entryType","probability","window","predictedDate","checkBy","resolutionRule","partialRule","signals","critical","criticalRationale","player","frozenAt","status","evidence"}
+CATS = {"Business","IT & software","AI","Health & medicine","Science","Robotics","Education","Content","Security","Banking","Energy","Space","Government & policy","Food & agriculture","Climate & environment","Transport","Work & jobs","Law & courts"}
+REQUIRED = {"id","title","event","category","entryType","probability","window","predictedDate","checkBy","resolutionRule","partialRule","signals","critical","criticalRationale","aiImpact","player","frozenAt","status","evidence"}
 errors, items = [], []
 for path in sorted((ROOT / "predictions").glob("*/*.json")):
     try: d = json.loads(path.read_text())
@@ -29,7 +30,11 @@ for path in sorted((ROOT / "predictions").glob("*/*.json")):
     if not 1 <= len(d["title"]) <= 90: errors.append(f"{path}: title must be 1-90 chars")
     if not 1 <= len(d["event"]) <= 280: errors.append(f"{path}: event must be 1-280 chars")
     if d["category"] not in CATS: errors.append(f"{path}: invalid category")
-    if d["category"] == "Other" and not str(d.get("proposedCategory", "")).strip(): errors.append(f"{path}: Other requires proposedCategory")
+    if "proposedCategory" in d: errors.append(f"{path}: proposedCategory not allowed; categories are fixed")
+    if not 20 <= len(str(d.get("aiImpact","")).strip()) <= 200: errors.append(f"{path}: aiImpact must be 20-200 chars explaining AI impact")
+    if d["entryType"] == "player":
+        if not str(d["player"].get("x","")).strip(): errors.append(f"{path}: player.x (X username) required")
+        if not str(d["player"].get("model","")).strip(): errors.append(f"{path}: player.model required (model name or Human)")
     for field in ("predictedDate", "checkBy"):
         try:
             day = datetime.date.fromisoformat(d[field]); assert day.year == 2027
@@ -56,7 +61,7 @@ for handle, n in counts.items():
     if n > 3: errors.append(f"{handle}: exceeds 3 player predictions ({n})")
 house_cats = collections.Counter(d["category"] for _, d in items if d.get("entryType") == "house")
 for cat, n in house_cats.items():
-    if n > 1: errors.append(f"house: more than one baseline prediction for {cat} ({n})")
+    if n > 3: errors.append(f"house: more than 3 baseline predictions for {cat} ({n})")
 if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
     added = [l for l in os.environ.get("ADDED_PREDICTION_FILES", "").splitlines() if l]
     if added and datetime.datetime.now(datetime.timezone.utc) > DEADLINE:

@@ -2,7 +2,7 @@
   "id": "codecowboyai-06",
   "title": "A robot beats an elite human on TV",
   "event": "A robot wins a sanctioned match or race against an elite human athlete in a mainstream sport, under official rules, broadcast publicly.",
-  "category": "Robotics & sport",
+  "category": "Robotics",
   "probability": 27,
   "window": "Jul-Nov 2027",
   "checkBy": "2027-11-30",
@@ -16,12 +16,14 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "Founding forecast",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
   "entryType": "house",
   "predictedDate": "2027-09-15",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "AI-controlled robots beating elite humans shows embodied AI crossing into physical skill."
 }

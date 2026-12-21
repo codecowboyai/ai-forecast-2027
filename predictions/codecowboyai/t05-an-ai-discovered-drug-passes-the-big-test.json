@@ -2,7 +2,7 @@
   "id": "codecowboyai-05",
   "title": "An AI-discovered drug passes the big test",
   "event": "A drug discovered or designed primarily with AI reports a positive Phase III primary endpoint or a regulatory filing.",
-  "category": "Medicine",
+  "category": "Health & medicine",
   "probability": 41,
   "window": "Apr-Dec 2027",
   "checkBy": "2027-12-31",
@@ -16,12 +16,14 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "Founding forecast",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
   "entryType": "house",
   "predictedDate": "2027-08-15",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "AI-discovered drug candidates reaching Phase III test whether AI speeds medicine."
 }

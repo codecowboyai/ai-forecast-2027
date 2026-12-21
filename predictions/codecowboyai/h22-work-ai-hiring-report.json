@@ -1,0 +1,29 @@
+{
+  "id": "codecowboyai-h22",
+  "title": "The org chart gets an AI line",
+  "event": "A Fortune 500 company publicly reports AI agents performing the work of at least 1,000 full-time-equivalent roles, with workforce impact disclosed.",
+  "category": "Work & jobs",
+  "entryType": "house",
+  "probability": 52,
+  "window": "Jan-Sep 2027",
+  "predictedDate": "2027-06-30",
+  "checkBy": "2027-09-30",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; record actualDate as the first date public evidence shows it occurred; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "x": "anozerov",
+    "agentName": "House baseline",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": [],
+  "actualDate": null,
+  "aiImpact": "AI agents substituting measurable FTE work reshapes jobs and org charts."
+}

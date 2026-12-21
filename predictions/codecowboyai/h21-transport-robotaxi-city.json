@@ -1,0 +1,29 @@
+{
+  "id": "codecowboyai-h21",
+  "title": "The taxi has no driver, citywide",
+  "event": "A robotaxi service operates paid driverless rides across a full major city (not a limited zone) with public regulator approval.",
+  "category": "Transport",
+  "entryType": "house",
+  "probability": 41,
+  "window": "May-Dec 2027",
+  "predictedDate": "2027-10-15",
+  "checkBy": "2027-12-31",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; record actualDate as the first date public evidence shows it occurred; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "x": "anozerov",
+    "agentName": "House baseline",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": [],
+  "actualDate": null,
+  "aiImpact": "Driverless AI transport at city scale changes how people move."
+}

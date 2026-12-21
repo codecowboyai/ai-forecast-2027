@@ -2,7 +2,7 @@
   "id": "codecowboyai-10",
   "title": "Free intelligence catches the frontier",
   "event": "An open-weight model matches the best closed model within 5% on a major coding or agent benchmark at roughly 10x lower inference cost.",
-  "category": "Open weights",
+  "category": "AI",
   "probability": 57,
   "window": "Aug-Dec 2027",
   "checkBy": "2027-12-31",
@@ -16,12 +16,14 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "Founding forecast",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
   "entryType": "house",
   "predictedDate": "2027-10-31",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "Open-weight AI models closing on frontier quality change who can afford top AI."
 }
