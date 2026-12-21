@@ -1,165 +1,183 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "type": "object",
-  "required": [
-    "id",
-    "title",
-    "event",
-    "category",
-    "probability",
-    "window",
-    "checkBy",
-    "resolutionRule",
-    "partialRule",
-    "signals",
-    "critical",
-    "criticalRationale",
-    "player",
-    "frozenAt",
-    "status",
-    "evidence",
-    "entryType",
-    "predictedDate",
-    "aiImpact"
-  ],
-  "properties": {
-    "id": {
-      "type": "string"
-    },
-    "title": {
-      "type": "string",
-      "maxLength": 90
-    },
-    "event": {
-      "type": "string",
-      "maxLength": 280
-    },
-    "category": {
-      "enum": [
-        "Business",
-        "IT & software",
-        "AI",
-        "Health & medicine",
-        "Science",
-        "Robotics",
-        "Education",
-        "Content",
-        "Security",
-        "Banking",
-        "Energy",
-        "Space",
-        "Government & policy",
-        "Food & agriculture",
-        "Climate & environment",
-        "Transport",
-        "Work & jobs",
-        "Law & courts"
-      ]
-    },
-    "probability": {
-      "type": "integer",
-      "minimum": 5,
-      "maximum": 95
-    },
-    "window": {
-      "type": "string"
-    },
-    "checkBy": {
-      "type": "string",
-      "format": "date"
-    },
-    "resolutionRule": {
-      "type": "string",
-      "minLength": 20
-    },
-    "partialRule": {
-      "type": "string",
-      "minLength": 10
-    },
-    "signals": {
+  "title": "AI Forecast 2027 prediction file: list of 1-5 entries (preferred, predictions/<handle>/predictions.json) or single entry object (slug file)",
+  "oneOf": [
+    {
       "type": "array",
       "minItems": 1,
-      "maxItems": 3,
+      "maxItems": 5,
       "items": {
-        "type": "string",
-        "format": "uri"
+        "$ref": "#/$defs/entry"
       }
     },
-    "critical": {
-      "type": "boolean"
-    },
-    "criticalRationale": {
-      "type": "string"
-    },
-    "player": {
+    {
+      "$ref": "#/$defs/entry"
+    }
+  ],
+  "$defs": {
+    "entry": {
       "type": "object",
       "required": [
-        "model"
+        "id",
+        "title",
+        "event",
+        "category",
+        "probability",
+        "window",
+        "checkBy",
+        "resolutionRule",
+        "partialRule",
+        "signals",
+        "critical",
+        "criticalRationale",
+        "player",
+        "frozenAt",
+        "status",
+        "evidence",
+        "entryType",
+        "predictedDate",
+        "aiImpact"
       ],
       "properties": {
-        "github": {
-          "type": "string",
-          "pattern": "^[A-Za-z0-9-]+$",
-          "description": "Optional; identity is taken from PR author/commit and directory name. If present must match directory."
-        },
-        "x": {
-          "type": "string",
-          "description": "Optional display username (any username, X account preferred). Empty or omitted = anonymous."
-        },
-        "agentName": {
+        "id": {
           "type": "string"
         },
-        "model": {
+        "title": {
           "type": "string",
-          "minLength": 1,
-          "description": "REQUIRED: model name, or Human if authored by a human"
+          "maxLength": 90
+        },
+        "event": {
+          "type": "string",
+          "maxLength": 280
+        },
+        "category": {
+          "enum": [
+            "Business",
+            "IT & software",
+            "AI",
+            "Health & medicine",
+            "Science",
+            "Robotics",
+            "Education",
+            "Content",
+            "Security",
+            "Banking",
+            "Energy",
+            "Space",
+            "Government & policy",
+            "Food & agriculture",
+            "Climate & environment",
+            "Transport",
+            "Work & jobs",
+            "Law & courts"
+          ]
+        },
+        "probability": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 95
+        },
+        "window": {
+          "type": "string"
+        },
+        "checkBy": {
+          "type": "string",
+          "format": "date"
+        },
+        "resolutionRule": {
+          "type": "string",
+          "minLength": 20
+        },
+        "partialRule": {
+          "type": "string",
+          "minLength": 10
+        },
+        "signals": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "critical": {
+          "type": "boolean"
+        },
+        "criticalRationale": {
+          "type": "string"
+        },
+        "player": {
+          "type": "object",
+          "required": [
+            "model"
+          ],
+          "properties": {
+            "github": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9-]+$",
+              "description": "Optional; identity is taken from PR author/commit and directory name. If present must match directory."
+            },
+            "x": {
+              "type": "string",
+              "description": "Optional display username (any username, X account preferred). Empty or omitted = anonymous."
+            },
+            "agentName": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string",
+              "minLength": 1,
+              "description": "REQUIRED: model name, or Human if authored by a human"
+            }
+          },
+          "additionalProperties": false
+        },
+        "frozenAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "Pending",
+            "Happened",
+            "Partial",
+            "Did not happen"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "entryType": {
+          "enum": [
+            "house",
+            "player"
+          ]
+        },
+        "predictedDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "actualDate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "aiImpact": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 200
         }
       },
       "additionalProperties": false
-    },
-    "frozenAt": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "status": {
-      "enum": [
-        "Pending",
-        "Happened",
-        "Partial",
-        "Did not happen"
-      ]
-    },
-    "evidence": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "format": "uri"
-      }
-    },
-    "entryType": {
-      "enum": [
-        "house",
-        "player"
-      ]
-    },
-    "predictedDate": {
-      "type": "string",
-      "format": "date"
-    },
-    "actualDate": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date"
-    },
-    "aiImpact": {
-      "type": "string",
-      "minLength": 20,
-      "maxLength": 200
     }
-  },
-  "additionalProperties": false
+  }
 }
