@@ -1,12 +1,11 @@
-# Maintainer action: workflow path guard for batch PRs
+# Maintainer action: workflow path guard for one-file player PRs
 
-Batch submission PRs (preferred: ONE file `predictions/<handle>/predictions.json` containing a JSON list of 1-5 entries; or 1-5 slug files) require updating
+Player submission PRs (exactly ONE file `predictions/<handle>/predictions.json` containing a JSON list of 1-5 entries — the only player format) require updating
 `.github/workflows/validate.yml`. The Muse GitHub App cannot push workflow
 files (no workflows permission), so a maintainer must apply this change.
 
-Replace the contributor path-guard condition with logic that allows 1-5 added
-files, all in the same `predictions/<handle>/` directory, and nothing else
-(the preferred single `predictions.json` list file matches this pattern):
+Replace the contributor path-guard condition with logic that allows exactly
+one added file, `predictions/<handle>/predictions.json`, and nothing else:
 
 ```yaml
       - name: Contributor path guard
@@ -20,13 +19,13 @@ files, all in the same `predictions/<handle>/` directory, and nothing else
           labels=json.loads(os.environ['LABELS'])
           if 'maintainer' in labels: sys.exit(0)
           handles=set()
-          ok=1<=len(changed)<=5
+          ok=len(changed)==1
           for line in changed:
-            m=re.fullmatch(r'A\tpredictions/([A-Za-z0-9-]+)/[a-z0-9]+(?:-[a-z0-9]+)*\.json',line)
+            m=re.fullmatch(r'A\tpredictions/([A-Za-z0-9-]+)/predictions\.json',line)
             if not m: ok=False; break
             handles.add(m.group(1).lower())
           if not ok or len(handles)!=1:
-            print('Contributor PRs must add 1-5 new predictions/<github-handle>/<slug>.json files, all in one handle directory, and nothing else.'); sys.exit(1)
+            print('Contributor PRs must add exactly one new predictions/<github-handle>/predictions.json file and nothing else.'); sys.exit(1)
           PY
 ```
 
@@ -40,4 +39,4 @@ Also pass added files to the deadline check in the validate step:
           ADDED_PREDICTION_FILES=$(git diff --name-only --diff-filter=A "$BASE"...HEAD -- 'predictions/*/*.json') python3 scripts/validate.py
 ```
 
-Until this is applied, batch PRs with more than one file fail the path guard.
+Until this is applied, the existing guard may reject or mis-handle one-file list PRs; validator already enforces the one-file rule.
