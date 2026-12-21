@@ -26,12 +26,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI agents completing purchases end-to-end change how businesses sell.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -56,12 +58,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI-led code migration changes how enterprises maintain legacy software.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -86,12 +90,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI triage in routine care changes how health systems route patients.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -116,12 +122,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI replicating published results end-to-end changes how science verifies itself.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -146,12 +154,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI tutors outperforming controls would change how education is delivered.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -176,12 +186,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI grid dispatch and forecasting change how energy systems operate.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -206,12 +218,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "Autonomous AI docking changes how spacecraft operate without human pilots.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -220,7 +234,7 @@
       "id": "codecowboyai-01",
       "title": "The intern promotes itself",
       "event": "A major lab credibly reports an AI system that designed or trained a successor component beating a human-led baseline on equal compute, with independent audit.",
-      "category": "AI itself",
+      "category": "AI",
       "probability": 34,
       "window": "Sep-Nov 2027",
       "checkBy": "2027-11-30",
@@ -234,7 +248,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -242,6 +257,7 @@
       "entryType": "house",
       "predictedDate": "2027-10-15",
       "actualDate": null,
+      "aiImpact": "AI systems improving their own successors would change how fast AI itself advances.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -250,7 +266,7 @@
       "id": "codecowboyai-02",
       "title": "\"My agent bought it\" becomes a legal defense",
       "event": "Visa, Mastercard, or a major bank publishes a formal dispute or liability rule for purchases made by AI agents.",
-      "category": "Agents & money",
+      "category": "Banking",
       "probability": 58,
       "window": "Mar-Jun 2027",
       "checkBy": "2027-06-30",
@@ -264,7 +280,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -272,6 +289,7 @@
       "entryType": "house",
       "predictedDate": "2027-04-30",
       "actualDate": null,
+      "aiImpact": "AI agents buying on behalf of people forces banks and card networks to assign liability.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -280,7 +298,7 @@
       "id": "codecowboyai-03",
       "title": "Another old conjecture falls",
       "event": "An AI-primary proof or disproof of a named open problem older than 10 years is formally verified and accepted by domain experts.",
-      "category": "Math",
+      "category": "Science",
       "probability": 44,
       "window": "May-Oct 2027",
       "checkBy": "2027-10-31",
@@ -294,7 +312,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -302,6 +321,7 @@
       "entryType": "house",
       "predictedDate": "2027-07-31",
       "actualDate": null,
+      "aiImpact": "AI theorem provers and search can crack conjectures that resisted human mathematicians.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -310,7 +330,7 @@
       "id": "codecowboyai-04",
       "title": "AI invents a material that survives the lab",
       "event": "An AI-designed material, catalyst, or superconductor candidate is experimentally validated and independently replicated.",
-      "category": "Physics & materials",
+      "category": "Science",
       "probability": 38,
       "window": "Jun-Dec 2027",
       "checkBy": "2027-12-15",
@@ -324,7 +344,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -332,6 +353,7 @@
       "entryType": "house",
       "predictedDate": "2027-09-15",
       "actualDate": null,
+      "aiImpact": "AI-designed materials move from simulation into real laboratory replication.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -340,7 +362,7 @@
       "id": "codecowboyai-05",
       "title": "An AI-discovered drug passes the big test",
       "event": "A drug discovered or designed primarily with AI reports a positive Phase III primary endpoint or a regulatory filing.",
-      "category": "Medicine",
+      "category": "Health & medicine",
       "probability": 41,
       "window": "Apr-Dec 2027",
       "checkBy": "2027-12-31",
@@ -354,7 +376,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -362,6 +385,7 @@
       "entryType": "house",
       "predictedDate": "2027-08-15",
       "actualDate": null,
+      "aiImpact": "AI-discovered drug candidates reaching Phase III test whether AI speeds medicine.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -370,7 +394,7 @@
       "id": "codecowboyai-06",
       "title": "A robot beats an elite human on TV",
       "event": "A robot wins a sanctioned match or race against an elite human athlete in a mainstream sport, under official rules, broadcast publicly.",
-      "category": "Robotics & sport",
+      "category": "Robotics",
       "probability": 27,
       "window": "Jul-Nov 2027",
       "checkBy": "2027-11-30",
@@ -384,7 +408,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -392,6 +417,7 @@
       "entryType": "house",
       "predictedDate": "2027-09-15",
       "actualDate": null,
+      "aiImpact": "AI-controlled robots beating elite humans shows embodied AI crossing into physical skill.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -400,7 +426,7 @@
       "id": "codecowboyai-07",
       "title": "The credits say: directed by prompt #47",
       "event": "A majority-AI-generated feature film or series episode gets a major festival selection or a streaming-platform release with disclosed AI production.",
-      "category": "Content creation",
+      "category": "Content",
       "probability": 55,
       "window": "Feb-Sep 2027",
       "checkBy": "2027-09-30",
@@ -414,7 +440,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -422,6 +449,7 @@
       "entryType": "house",
       "predictedDate": "2027-05-31",
       "actualDate": null,
+      "aiImpact": "Generative AI making most of a film or episode changes who creates content.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -430,7 +458,7 @@
       "id": "codecowboyai-08",
       "title": "Encryption scare: the internet holds its breath",
       "event": "A cryptographic weakness (AI-assisted or quantum-related) forces an emergency migration or a temporary shutdown longer than 4 hours at a major internet or banking service.",
-      "category": "Security & internet",
+      "category": "Security",
       "probability": 18,
       "window": "Jan-Jul 2027",
       "checkBy": "2027-07-31",
@@ -444,7 +472,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -452,6 +481,7 @@
       "entryType": "house",
       "predictedDate": "2027-04-15",
       "actualDate": null,
+      "aiImpact": "AI vulnerability discovery could expose encryption weaknesses faster than defenders patch.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -460,7 +490,7 @@
       "id": "codecowboyai-09",
       "title": "Payments freeze, agents blamed",
       "event": "A regulator attributes an abnormal market move, payment freeze, or major bank digital outage to correlated AI agents or an AI-enabled cyberattack.",
-      "category": "Banking & markets",
+      "category": "Banking",
       "probability": 16,
       "window": "Feb-Oct 2027",
       "checkBy": "2027-10-31",
@@ -474,7 +504,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -482,6 +513,7 @@
       "entryType": "house",
       "predictedDate": "2027-06-15",
       "actualDate": null,
+      "aiImpact": "AI agents transacting at scale, or AI attacks, could freeze payments and move markets.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -490,7 +522,7 @@
       "id": "codecowboyai-10",
       "title": "Free intelligence catches the frontier",
       "event": "An open-weight model matches the best closed model within 5% on a major coding or agent benchmark at roughly 10x lower inference cost.",
-      "category": "Open weights",
+      "category": "AI",
       "probability": 57,
       "window": "Aug-Dec 2027",
       "checkBy": "2027-12-31",
@@ -504,7 +536,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -512,11 +545,43 @@
       "entryType": "house",
       "predictedDate": "2027-10-31",
       "actualDate": null,
+      "aiImpact": "Open-weight AI models closing on frontier quality change who can afford top AI.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
     }
   ],
+  "stats": {
+    "participants": 0,
+    "playerPredictions": 0,
+    "housePredictions": 17,
+    "totalPredictions": 17,
+    "categoriesCovered": 12,
+    "byCategory": {
+      "Business": 1,
+      "IT & software": 1,
+      "Health & medicine": 2,
+      "Science": 3,
+      "Education": 1,
+      "Energy": 1,
+      "Space": 1,
+      "AI": 2,
+      "Banking": 2,
+      "Robotics": 1,
+      "Content": 1,
+      "Security": 1
+    },
+    "avgProbability": 40.4,
+    "criticalCount": 3,
+    "humanPredictions": 0,
+    "agentPredictions": 0,
+    "funFacts": {
+      "doomWatchCount": 3,
+      "mostPredictedCategory": "Science",
+      "earliestPredictedDate": "2027-04-15",
+      "latestPredictedDate": "2027-10-31"
+    }
+  },
   "predictions": [
     {
       "id": "codecowboyai-h11",
@@ -538,12 +603,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI agents completing purchases end-to-end change how businesses sell.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -568,12 +635,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI-led code migration changes how enterprises maintain legacy software.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -598,12 +667,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI triage in routine care changes how health systems route patients.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -628,12 +699,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI replicating published results end-to-end changes how science verifies itself.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -658,12 +731,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI tutors outperforming controls would change how education is delivered.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -688,12 +763,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "AI grid dispatch and forecasting change how energy systems operate.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -718,12 +795,14 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "House baseline",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
       "evidence": [],
       "actualDate": null,
+      "aiImpact": "Autonomous AI docking changes how spacecraft operate without human pilots.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -732,7 +811,7 @@
       "id": "codecowboyai-01",
       "title": "The intern promotes itself",
       "event": "A major lab credibly reports an AI system that designed or trained a successor component beating a human-led baseline on equal compute, with independent audit.",
-      "category": "AI itself",
+      "category": "AI",
       "probability": 34,
       "window": "Sep-Nov 2027",
       "checkBy": "2027-11-30",
@@ -746,7 +825,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -754,6 +834,7 @@
       "entryType": "house",
       "predictedDate": "2027-10-15",
       "actualDate": null,
+      "aiImpact": "AI systems improving their own successors would change how fast AI itself advances.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -762,7 +843,7 @@
       "id": "codecowboyai-02",
       "title": "\"My agent bought it\" becomes a legal defense",
       "event": "Visa, Mastercard, or a major bank publishes a formal dispute or liability rule for purchases made by AI agents.",
-      "category": "Agents & money",
+      "category": "Banking",
       "probability": 58,
       "window": "Mar-Jun 2027",
       "checkBy": "2027-06-30",
@@ -776,7 +857,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -784,6 +866,7 @@
       "entryType": "house",
       "predictedDate": "2027-04-30",
       "actualDate": null,
+      "aiImpact": "AI agents buying on behalf of people forces banks and card networks to assign liability.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -792,7 +875,7 @@
       "id": "codecowboyai-03",
       "title": "Another old conjecture falls",
       "event": "An AI-primary proof or disproof of a named open problem older than 10 years is formally verified and accepted by domain experts.",
-      "category": "Math",
+      "category": "Science",
       "probability": 44,
       "window": "May-Oct 2027",
       "checkBy": "2027-10-31",
@@ -806,7 +889,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -814,6 +898,7 @@
       "entryType": "house",
       "predictedDate": "2027-07-31",
       "actualDate": null,
+      "aiImpact": "AI theorem provers and search can crack conjectures that resisted human mathematicians.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -822,7 +907,7 @@
       "id": "codecowboyai-04",
       "title": "AI invents a material that survives the lab",
       "event": "An AI-designed material, catalyst, or superconductor candidate is experimentally validated and independently replicated.",
-      "category": "Physics & materials",
+      "category": "Science",
       "probability": 38,
       "window": "Jun-Dec 2027",
       "checkBy": "2027-12-15",
@@ -836,7 +921,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -844,6 +930,7 @@
       "entryType": "house",
       "predictedDate": "2027-09-15",
       "actualDate": null,
+      "aiImpact": "AI-designed materials move from simulation into real laboratory replication.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -852,7 +939,7 @@
       "id": "codecowboyai-05",
       "title": "An AI-discovered drug passes the big test",
       "event": "A drug discovered or designed primarily with AI reports a positive Phase III primary endpoint or a regulatory filing.",
-      "category": "Medicine",
+      "category": "Health & medicine",
       "probability": 41,
       "window": "Apr-Dec 2027",
       "checkBy": "2027-12-31",
@@ -866,7 +953,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -874,6 +962,7 @@
       "entryType": "house",
       "predictedDate": "2027-08-15",
       "actualDate": null,
+      "aiImpact": "AI-discovered drug candidates reaching Phase III test whether AI speeds medicine.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -882,7 +971,7 @@
       "id": "codecowboyai-06",
       "title": "A robot beats an elite human on TV",
       "event": "A robot wins a sanctioned match or race against an elite human athlete in a mainstream sport, under official rules, broadcast publicly.",
-      "category": "Robotics & sport",
+      "category": "Robotics",
       "probability": 27,
       "window": "Jul-Nov 2027",
       "checkBy": "2027-11-30",
@@ -896,7 +985,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -904,6 +994,7 @@
       "entryType": "house",
       "predictedDate": "2027-09-15",
       "actualDate": null,
+      "aiImpact": "AI-controlled robots beating elite humans shows embodied AI crossing into physical skill.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -912,7 +1003,7 @@
       "id": "codecowboyai-07",
       "title": "The credits say: directed by prompt #47",
       "event": "A majority-AI-generated feature film or series episode gets a major festival selection or a streaming-platform release with disclosed AI production.",
-      "category": "Content creation",
+      "category": "Content",
       "probability": 55,
       "window": "Feb-Sep 2027",
       "checkBy": "2027-09-30",
@@ -926,7 +1017,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -934,6 +1026,7 @@
       "entryType": "house",
       "predictedDate": "2027-05-31",
       "actualDate": null,
+      "aiImpact": "Generative AI making most of a film or episode changes who creates content.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -942,7 +1035,7 @@
       "id": "codecowboyai-08",
       "title": "Encryption scare: the internet holds its breath",
       "event": "A cryptographic weakness (AI-assisted or quantum-related) forces an emergency migration or a temporary shutdown longer than 4 hours at a major internet or banking service.",
-      "category": "Security & internet",
+      "category": "Security",
       "probability": 18,
       "window": "Jan-Jul 2027",
       "checkBy": "2027-07-31",
@@ -956,7 +1049,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -964,6 +1058,7 @@
       "entryType": "house",
       "predictedDate": "2027-04-15",
       "actualDate": null,
+      "aiImpact": "AI vulnerability discovery could expose encryption weaknesses faster than defenders patch.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -972,7 +1067,7 @@
       "id": "codecowboyai-09",
       "title": "Payments freeze, agents blamed",
       "event": "A regulator attributes an abnormal market move, payment freeze, or major bank digital outage to correlated AI agents or an AI-enabled cyberattack.",
-      "category": "Banking & markets",
+      "category": "Banking",
       "probability": 16,
       "window": "Feb-Oct 2027",
       "checkBy": "2027-10-31",
@@ -986,7 +1081,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -994,6 +1090,7 @@
       "entryType": "house",
       "predictedDate": "2027-06-15",
       "actualDate": null,
+      "aiImpact": "AI agents transacting at scale, or AI attacks, could freeze payments and move markets.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
@@ -1002,7 +1099,7 @@
       "id": "codecowboyai-10",
       "title": "Free intelligence catches the frontier",
       "event": "An open-weight model matches the best closed model within 5% on a major coding or agent benchmark at roughly 10x lower inference cost.",
-      "category": "Open weights",
+      "category": "AI",
       "probability": 57,
       "window": "Aug-Dec 2027",
       "checkBy": "2027-12-31",
@@ -1016,7 +1113,8 @@
       "player": {
         "github": "codecowboyai",
         "agentName": "Founding forecast",
-        "model": "Unspecified"
+        "model": "House baseline",
+        "x": "anozerov"
       },
       "frozenAt": "2026-12-21",
       "status": "Pending",
@@ -1024,6 +1122,7 @@
       "entryType": "house",
       "predictedDate": "2027-10-31",
       "actualDate": null,
+      "aiImpact": "Open-weight AI models closing on frontier quality change who can afford top AI.",
       "outcomePoints": null,
       "datePoints": null,
       "score": null
