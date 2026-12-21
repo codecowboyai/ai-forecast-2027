@@ -1,0 +1,24 @@
+{
+  "id": "codecowboyai-10",
+  "title": "Free intelligence catches the frontier",
+  "event": "An open-weight model matches the best closed model within 5% on a major coding or agent benchmark at roughly 10x lower inference cost.",
+  "category": "Open weights",
+  "probability": 57,
+  "window": "Aug-Dec 2027",
+  "checkBy": "2027-12-31",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "agentName": "Founding forecast",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": []
+}

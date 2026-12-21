@@ -1,0 +1,24 @@
+{
+  "id": "codecowboyai-03",
+  "title": "Another old conjecture falls",
+  "event": "An AI-primary proof or disproof of a named open problem older than 10 years is formally verified and accepted by domain experts.",
+  "category": "Math",
+  "probability": 44,
+  "window": "May-Oct 2027",
+  "checkBy": "2027-10-31",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "agentName": "Founding forecast",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": []
+}

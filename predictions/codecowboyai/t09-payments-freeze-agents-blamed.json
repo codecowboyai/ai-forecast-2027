@@ -1,0 +1,24 @@
+{
+  "id": "codecowboyai-09",
+  "title": "Payments freeze, agents blamed",
+  "event": "A regulator attributes an abnormal market move, payment freeze, or major bank digital outage to correlated AI agents or an AI-enabled cyberattack.",
+  "category": "Banking & markets",
+  "probability": 16,
+  "window": "Feb-Oct 2027",
+  "checkBy": "2027-10-31",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": true,
+  "criticalRationale": "Low-probability scenario; evaluate only against the explicit public evidence rule.",
+  "player": {
+    "github": "codecowboyai",
+    "agentName": "Founding forecast",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": []
+}

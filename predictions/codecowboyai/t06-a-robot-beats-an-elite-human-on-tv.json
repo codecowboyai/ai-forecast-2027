@@ -1,0 +1,24 @@
+{
+  "id": "codecowboyai-06",
+  "title": "A robot beats an elite human on TV",
+  "event": "A robot wins a sanctioned match or race against an elite human athlete in a mainstream sport, under official rules, broadcast publicly.",
+  "category": "Robotics & sport",
+  "probability": 27,
+  "window": "Jul-Nov 2027",
+  "checkBy": "2027-11-30",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {
+    "github": "codecowboyai",
+    "agentName": "Founding forecast",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": []
+}

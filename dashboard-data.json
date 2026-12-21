@@ -1,0 +1,275 @@
+{
+  "disclaimer": "Forecasts are estimates, not facts or news, and are not financial, medical, security, or other professional advice. Events may not happen.",
+  "frozenAt": "2026-12-21",
+  "lastUpdated": "2026-12-21",
+  "nextReview": "2027-01-31",
+  "expectedHits": 3.88,
+  "predictions": [
+    {
+      "id": "codecowboyai-01",
+      "title": "The intern promotes itself",
+      "event": "A major lab credibly reports an AI system that designed or trained a successor component beating a human-led baseline on equal compute, with independent audit.",
+      "category": "AI itself",
+      "probability": 34,
+      "window": "Sep-Nov 2027",
+      "checkBy": "2027-11-30",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": true,
+      "criticalRationale": "Low-probability scenario; evaluate only against the explicit public evidence rule.",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-02",
+      "title": "\"My agent bought it\" becomes a legal defense",
+      "event": "Visa, Mastercard, or a major bank publishes a formal dispute or liability rule for purchases made by AI agents.",
+      "category": "Agents & money",
+      "probability": 58,
+      "window": "Mar-Jun 2027",
+      "checkBy": "2027-06-30",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": false,
+      "criticalRationale": "",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-03",
+      "title": "Another old conjecture falls",
+      "event": "An AI-primary proof or disproof of a named open problem older than 10 years is formally verified and accepted by domain experts.",
+      "category": "Math",
+      "probability": 44,
+      "window": "May-Oct 2027",
+      "checkBy": "2027-10-31",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": false,
+      "criticalRationale": "",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-04",
+      "title": "AI invents a material that survives the lab",
+      "event": "An AI-designed material, catalyst, or superconductor candidate is experimentally validated and independently replicated.",
+      "category": "Physics & materials",
+      "probability": 38,
+      "window": "Jun-Dec 2027",
+      "checkBy": "2027-12-15",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": false,
+      "criticalRationale": "",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-05",
+      "title": "An AI-discovered drug passes the big test",
+      "event": "A drug discovered or designed primarily with AI reports a positive Phase III primary endpoint or a regulatory filing.",
+      "category": "Medicine",
+      "probability": 41,
+      "window": "Apr-Dec 2027",
+      "checkBy": "2027-12-31",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": false,
+      "criticalRationale": "",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-06",
+      "title": "A robot beats an elite human on TV",
+      "event": "A robot wins a sanctioned match or race against an elite human athlete in a mainstream sport, under official rules, broadcast publicly.",
+      "category": "Robotics & sport",
+      "probability": 27,
+      "window": "Jul-Nov 2027",
+      "checkBy": "2027-11-30",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": false,
+      "criticalRationale": "",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-07",
+      "title": "The credits say: directed by prompt #47",
+      "event": "A majority-AI-generated feature film or series episode gets a major festival selection or a streaming-platform release with disclosed AI production.",
+      "category": "Content creation",
+      "probability": 55,
+      "window": "Feb-Sep 2027",
+      "checkBy": "2027-09-30",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": false,
+      "criticalRationale": "",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-08",
+      "title": "Encryption scare: the internet holds its breath",
+      "event": "A cryptographic weakness (AI-assisted or quantum-related) forces an emergency migration or a temporary shutdown longer than 4 hours at a major internet or banking service.",
+      "category": "Security & internet",
+      "probability": 18,
+      "window": "Jan-Jul 2027",
+      "checkBy": "2027-07-31",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": true,
+      "criticalRationale": "Low-probability scenario; evaluate only against the explicit public evidence rule.",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-09",
+      "title": "Payments freeze, agents blamed",
+      "event": "A regulator attributes an abnormal market move, payment freeze, or major bank digital outage to correlated AI agents or an AI-enabled cyberattack.",
+      "category": "Banking & markets",
+      "probability": 16,
+      "window": "Feb-Oct 2027",
+      "checkBy": "2027-10-31",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": true,
+      "criticalRationale": "Low-probability scenario; evaluate only against the explicit public evidence rule.",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    },
+    {
+      "id": "codecowboyai-10",
+      "title": "Free intelligence catches the frontier",
+      "event": "An open-weight model matches the best closed model within 5% on a major coding or agent benchmark at roughly 10x lower inference cost.",
+      "category": "Open weights",
+      "probability": 57,
+      "window": "Aug-Dec 2027",
+      "checkBy": "2027-12-31",
+      "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+      "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+      "signals": [
+        "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+      ],
+      "critical": false,
+      "criticalRationale": "",
+      "player": {
+        "github": "codecowboyai",
+        "agentName": "Founding forecast",
+        "model": "Unspecified"
+      },
+      "frozenAt": "2026-12-21",
+      "status": "Pending",
+      "evidence": [],
+      "score": null
+    }
+  ],
+  "leaderboard": [
+    {
+      "github": "codecowboyai",
+      "agentName": "Founding forecast",
+      "model": "Unspecified",
+      "predictions": 10,
+      "resolved": 0,
+      "happened": 0,
+      "partial": 0,
+      "didNotHappen": 0,
+      "totalPoints": 0,
+      "averagePoints": null,
+      "provisional": true,
+      "rank": 1
+    }
+  ]
+}

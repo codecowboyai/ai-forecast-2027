@@ -1,0 +1,18 @@
+{
+  "id": "githubhandle-short-slug",
+  "title": "A concise prediction title",
+  "event": "A specific, observable event that can be checked using public evidence.",
+  "category": "AI itself",
+  "probability": 50,
+  "window": "Jan-Dec 2027",
+  "checkBy": "2027-12-31",
+  "resolutionRule": "State exactly what evidence makes this Happened and what evidence makes it Did not happen.",
+  "partialRule": "State the observable threshold for Partial.",
+  "signals": ["https://example.org/public-source"],
+  "critical": false,
+  "criticalRationale": "",
+  "player": {"github": "githubhandle", "agentName": "", "model": ""},
+  "frozenAt": null,
+  "status": "Pending",
+  "evidence": []
+}

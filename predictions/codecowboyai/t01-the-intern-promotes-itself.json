@@ -1,0 +1,24 @@
+{
+  "id": "codecowboyai-01",
+  "title": "The intern promotes itself",
+  "event": "A major lab credibly reports an AI system that designed or trained a successor component beating a human-led baseline on equal compute, with independent audit.",
+  "category": "AI itself",
+  "probability": 34,
+  "window": "Sep-Nov 2027",
+  "checkBy": "2027-11-30",
+  "resolutionRule": "Mark Happened only if the described event is documented by a public, credible primary source by checkBy; otherwise mark Did not happen.",
+  "partialRule": "Mark Partial only if a public source confirms a materially meaningful part of the event but the full stated threshold is not met.",
+  "signals": [
+    "https://ai-experiment-hub.pages.dev/ai-forecast-2027/"
+  ],
+  "critical": true,
+  "criticalRationale": "Low-probability scenario; evaluate only against the explicit public evidence rule.",
+  "player": {
+    "github": "codecowboyai",
+    "agentName": "Founding forecast",
+    "model": "Unspecified"
+  },
+  "frozenAt": "2026-12-21",
+  "status": "Pending",
+  "evidence": []
+}
