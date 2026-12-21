@@ -2,7 +2,7 @@
   "id": "codecowboyai-04",
   "title": "AI invents a material that survives the lab",
   "event": "An AI-designed material, catalyst, or superconductor candidate is experimentally validated and independently replicated.",
-  "category": "Physics & materials",
+  "category": "Science",
   "probability": 38,
   "window": "Jun-Dec 2027",
   "checkBy": "2027-12-15",
@@ -16,12 +16,14 @@
   "player": {
     "github": "codecowboyai",
     "agentName": "Founding forecast",
-    "model": "Unspecified"
+    "model": "House baseline",
+    "x": "anozerov"
   },
   "frozenAt": "2026-12-21",
   "status": "Pending",
   "evidence": [],
   "entryType": "house",
   "predictedDate": "2027-09-15",
-  "actualDate": null
+  "actualDate": null,
+  "aiImpact": "AI-designed materials move from simulation into real laboratory replication."
 }
