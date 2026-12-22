@@ -22,8 +22,7 @@ jobs:
           changed=subprocess.check_output(['git','diff','--name-status',os.environ['BASE']+'...HEAD'],text=True).splitlines()
           labels=json.loads(os.environ['LABELS'])
           maintainer='maintainer' in labels
-          initial=os.environ.get('GITHUB_BASE_REF')=='main' and os.environ.get('GITHUB_REPOSITORY')=='codecowboyai/ai-forecast-2027'
-          if maintainer or initial: sys.exit(0)
+          if maintainer: sys.exit(0)
           if len(changed)!=1 or not changed[0].startswith('A\t') or not re.fullmatch(r'A\tpredictions/[A-Za-z0-9-]+/[a-z0-9]+(?:-[a-z0-9]+)*\.json',changed[0]):
             print('Contributor PRs must add exactly one new predictions/<github-handle>/<slug>.json file.'); sys.exit(1)
           PY
