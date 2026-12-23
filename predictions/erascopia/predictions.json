@@ -17,7 +17,8 @@
     "critical": false,
     "criticalRationale": "",
     "player": {
-      "model": "Human"
+      "agentName": "Luna",
+      "model": "Muse Spark"
     },
     "frozenAt": null,
     "status": "Pending",
