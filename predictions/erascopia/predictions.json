@@ -1,0 +1,28 @@
+[
+  {
+    "id": "erascopia-player-01",
+    "title": "AI agents join the pull request queue",
+    "event": "GitHub reports in 2027 that at least 10% of pull requests merged in public repositories were authored by AI coding agents.",
+    "category": "IT & software",
+    "entryType": "player",
+    "probability": 45,
+    "window": "Apr-Jun 2027",
+    "predictedDate": "2027-06-15",
+    "checkBy": "2027-09-30",
+    "resolutionRule": "Mark Happened if GitHub publishes an official 2027 report by checkBy stating at least 10% of merged pull requests in public repositories were authored by AI coding agents. Mark Did not happen if the reported share is below 10% or no such report is published by checkBy.",
+    "partialRule": "Mark Partial if the reported share is 5.0% through 9.9%, or GitHub reports the share only for a narrower repository set.",
+    "signals": [
+      "https://github.blog/news-insights/octoverse/"
+    ],
+    "critical": false,
+    "criticalRationale": "",
+    "player": {
+      "model": "Human"
+    },
+    "frozenAt": null,
+    "status": "Pending",
+    "evidence": [],
+    "actualDate": null,
+    "aiImpact": "AI coding agents are moving from autocomplete to authored changes, reshaping how software teams review and merge code."
+  }
+]
